@@ -4,7 +4,7 @@
     "pregunta": "¿Cuál es el orden correcto del ciclo contable?",
     "opciones": [
       "Documento → Libro Diario → Libro Mayor → Balance de 8 columnas → Estados financieros",
-      "Libro Mayor → Documento → Libro Diario → Estados financieros → Balance",
+      "Libro Mayor → Documento → Libro Diario → Estados financieros → Balance de 8 columnas",
       "Balance de 8 columnas → Libro Diario → Libro Mayor → Documento",
       "Documento → Estados financieros → Libro Mayor → Libro Diario"
     ],
@@ -17,8 +17,8 @@
     "pregunta": "¿Qué registra el Libro Diario?",
     "opciones": [
       "Las operaciones en orden cronológico, como asientos",
-      "Los saldos de cada cuenta al cierre",
-      "Solo las ventas del día",
+      "Los saldos finales de cada cuenta al cierre del ejercicio",
+      "Solo las ventas del día con su boleta o factura",
       "Los sueldos de los trabajadores"
     ],
     "correcta": 0,
@@ -29,9 +29,9 @@
     "id": "n2-q03",
     "pregunta": "¿Qué hace el Libro Mayor?",
     "opciones": [
-      "Agrupa los movimientos por cuenta para conocer el saldo de cada una",
-      "Registra las operaciones en orden de fecha",
-      "Calcula los impuestos del mes",
+      "Agrupa los movimientos por cuenta para conocer su saldo",
+      "Registra todas las operaciones en orden de fecha, como asientos",
+      "Calcula los impuestos que la empresa debe pagar cada mes",
       "Lista a los clientes morosos"
     ],
     "correcta": 0,
@@ -56,8 +56,8 @@
     "pregunta": "¿Cuáles son las cuatro parejas de columnas del Balance de 8 columnas?",
     "opciones": [
       "Sumas, Saldos, Inventario y Resultados",
-      "Activo, Pasivo, Ingresos y Gastos",
-      "Debe, Haber, IVA y Total",
+      "Activo, Pasivo, Ingresos y Gastos del año",
+      "Debe, Haber, IVA Crédito e IVA Débito",
       "Caja, Banco, Clientes y Proveedores"
     ],
     "correcta": 0,
@@ -69,7 +69,7 @@
     "pregunta": "En el Balance de 8 columnas, ¿dónde van las cuentas de Ingreso y de Gasto?",
     "opciones": [
       "En Resultados: los gastos en Pérdidas y los ingresos en Ganancias",
-      "En Inventario: los gastos en Activo y los ingresos en Pasivo",
+      "En Inventario: los gastos en el Activo y los ingresos en el Pasivo",
       "Solo en la columna de Sumas",
       "No aparecen en el balance"
     ],
@@ -95,8 +95,8 @@
     "pregunta": "Si en Resultados las Ganancias suman más que las Pérdidas, la diferencia es…",
     "opciones": [
       "Una utilidad, que se anota en Pérdidas y en Pasivo para cuadrar",
-      "Una pérdida, que se anota en Ganancias y en Activo",
-      "Un error: siempre deben ser iguales antes del cierre",
+      "Una pérdida, que se anota en Ganancias y en Activo para cuadrar",
+      "Un error: siempre deben ser iguales antes de hacer el cierre",
       "Un impuesto por pagar"
     ],
     "correcta": 0,
@@ -110,7 +110,7 @@
       "Hay un error en algún asiento o al mayorizar",
       "La empresa tuvo pérdidas",
       "Falta calcular el IVA del mes",
-      "Es normal: cuadran recién en Resultados"
+      "Es normal: las columnas recién cuadran en Resultados"
     ],
     "correcta": 0,
     "explicacion": "Si todos los asientos cumplen la partida doble y se mayorizaron bien, el total Debe es igual al total Haber. Si no cuadra, hay un error antes del balance.",
@@ -147,7 +147,7 @@
     "pregunta": "¿Para qué sirve una nota de crédito?",
     "opciones": [
       "Para anular o rebajar una factura ya emitida",
-      "Para cobrar un monto adicional al cliente",
+      "Para cobrarle al cliente un monto adicional a la factura",
       "Para trasladar mercaderías",
       "Para pedir un préstamo al banco"
     ],
@@ -212,9 +212,9 @@
     "pregunta": "¿Qué es el Registro de Compras y Ventas (RCV)?",
     "opciones": [
       "El registro que el SII arma con los documentos electrónicos emitidos y recibidos",
-      "Un libro que la empresa lleva a mano en papel",
+      "Un libro auxiliar que la empresa lleva a mano en papel y entrega al SII cada año",
       "El listado de clientes que deben dinero",
-      "La declaración anual de impuesto a la renta"
+      "La declaración anual de impuesto a la renta que se presenta en abril"
     ],
     "correcta": 0,
     "explicacion": "El SII construye el RCV a partir de los DTE emitidos y recibidos. La empresa lo revisa, acepta o reclama documentos y lo usa como base para su declaración de IVA.",
@@ -224,9 +224,9 @@
     "id": "n2-q18",
     "pregunta": "¿Por qué la columna de Saldos debe cuadrar?",
     "opciones": [
-      "Porque si las Sumas cuadran, la suma de saldos deudores es igual a la de saldos acreedores",
-      "Porque el SII lo exige al final de cada mes",
-      "Porque se agrega la utilidad del ejercicio",
+      "Porque si las Sumas cuadran, los saldos deudores suman lo mismo que los acreedores",
+      "Porque el SII exige que cuadre en la declaración que se presenta cada mes",
+      "Porque se le agrega la utilidad del ejercicio antes de traspasar los saldos a Inventario",
       "No necesita cuadrar"
     ],
     "correcta": 0,
@@ -238,7 +238,7 @@
     "pregunta": "¿Cuándo se emite una factura exenta electrónica (34)?",
     "opciones": [
       "Cuando la venta o servicio está exento de IVA",
-      "Cuando el cliente no quiere pagar IVA",
+      "Cuando el cliente no quiere pagar el IVA de su compra",
       "Para anular una factura",
       "Para trasladar mercaderías"
     ],
@@ -252,7 +252,7 @@
     "opciones": [
       "No: el crédito fiscal se respalda con factura",
       "Sí, siempre",
-      "Sí, si la boleta es mayor a $100.000",
+      "Sí, siempre que la boleta sea mayor a $100.000",
       "Solo en diciembre"
     ],
     "correcta": 0,
@@ -264,9 +264,9 @@
     "pregunta": "Las Sumas y los Saldos cuadran, pero Inventario no cuadra después de anotar el resultado. ¿Dónde está el error?",
     "opciones": [
       "En la clasificación de algún saldo (Inventario o Resultados) o en el resultado",
-      "En el Libro Diario",
-      "En el IVA",
-      "No hay error posible"
+      "En el Libro Diario, porque algún asiento quedó con Debe distinto del Haber",
+      "En el cálculo del IVA del mes, que no entra en el balance",
+      "No hay error posible si las Sumas ya cuadraron"
     ],
     "correcta": 0,
     "explicacion": "Si las primeras parejas cuadran, los asientos y saldos están bien: el problema está en las columnas de Inventario o Resultados.",
@@ -276,10 +276,10 @@
     "id": "n2-q22",
     "pregunta": "Una cuenta de ingreso (Ventas) aparece con saldo deudor. ¿Qué indica?",
     "opciones": [
-      "Probablemente hay un error: los ingresos normalmente tienen saldo acreedor",
-      "Que se vendió mucho",
-      "Que es normal a fin de mes",
-      "Que hay que pagar IVA"
+      "Probablemente un error: los ingresos suelen tener saldo acreedor",
+      "Que se vendió mucho más de lo habitual durante el mes",
+      "Que es algo normal a fin de mes, antes de hacer el cierre contable",
+      "Que la empresa tiene que pagar más IVA ese período"
     ],
     "correcta": 0,
     "explicacion": "Un saldo contrario a la naturaleza de la cuenta es una señal para revisar los asientos.",
@@ -290,9 +290,9 @@
     "pregunta": "En el Libro Mayor, ¿cómo se representa cada cuenta?",
     "opciones": [
       "Como una Cuenta T con su Debe y su Haber",
-      "Como un asiento completo",
+      "Como un asiento completo con fecha y glosa",
       "Como una factura",
-      "Como un porcentaje"
+      "Como un porcentaje del total del balance"
     ],
     "correcta": 0,
     "explicacion": "El Mayor agrupa todos los movimientos de cada cuenta en su propia T.",
@@ -302,9 +302,9 @@
     "id": "n2-q24",
     "pregunta": "¿Qué es el remanente de crédito fiscal?",
     "opciones": [
-      "El IVA crédito que supera al débito del mes y se usa en los meses siguientes",
-      "Una multa del SII",
-      "El IVA de las boletas",
+      "El IVA crédito que excede al débito del mes y se usa después",
+      "Una multa que cobra el SII por declarar el IVA fuera de plazo",
+      "El IVA que se paga en las boletas de compras del mes",
       "Un préstamo del banco"
     ],
     "correcta": 0,

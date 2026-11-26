@@ -34,7 +34,7 @@
   {
     "id": "n2-s05",
     "pregunta": "Llevas 50 kg de masa desde tu cocina central a la nueva sucursal. No es una venta. ¿Qué documento acompaña el traslado?",
-    "opciones": ["Guía de despacho electrónica (52)", "Factura electrónica (33)", "Boleta electrónica (39)", "Nota de crédito electrónica (61)"],
+    "opciones": ["Guía de despacho electrónica (52)", "Factura electrónica (33)", "Boleta electrónica (39)", "Factura de compra electrónica (46)"],
     "correcta": 0,
     "explicacion": "Los traslados de bienes, aunque no sean venta, se respaldan con guía de despacho.",
     "fuente": "DL 825, art. 55"
@@ -43,9 +43,9 @@
     "id": "n2-s06",
     "pregunta": "Emitiste una factura con el RUT del cliente equivocado. ¿Qué haces?",
     "opciones": [
-      "Emites una nota de crédito que la anula y luego una factura nueva con los datos correctos",
-      "Borras la factura del sistema del SII",
-      "Emites una nota de débito por el mismo monto",
+      "Emites una nota de crédito que la anula y luego una factura nueva correcta",
+      "Borras la factura del sistema del SII y emites otra nueva con el RUT correcto",
+      "Emites una nota de débito por el mismo monto para compensarla",
       "La corriges a mano y la vuelves a enviar"
     ],
     "correcta": 0,
@@ -64,9 +64,9 @@
     "id": "n2-s08",
     "pregunta": "Al cerrar el mes, tu IVA Crédito Fiscal es mayor que tu IVA Débito Fiscal. ¿Qué pasa?",
     "opciones": [
-      "No pagas IVA ese mes y la diferencia queda como remanente para el mes siguiente",
-      "El SII te devuelve la diferencia de inmediato",
-      "Debes pagar igual el IVA Débito",
+      "No pagas IVA ese mes y la diferencia queda como remanente para el siguiente",
+      "El SII te devuelve la diferencia de inmediato, en dinero, a tu cuenta bancaria",
+      "Debes pagar igual el IVA Débito completo ese mes",
       "Pierdes la diferencia"
     ],
     "correcta": 0,

@@ -3,8 +3,8 @@
     "id": "n3-q01",
     "pregunta": "¿Qué muestra el Balance General (Estado de Situación Financiera)?",
     "opciones": [
-      "Lo que la empresa tiene, lo que debe y lo que pertenece a los dueños, a una fecha determinada",
-      "Lo que la empresa ganó o perdió durante un período",
+      "Lo que la empresa tiene, lo que debe y lo de los dueños, a una fecha",
+      "Lo que la empresa ganó o perdió durante un período, con sus ingresos y gastos",
       "Las entradas y salidas de dinero del mes",
       "La lista de todos los asientos del año"
     ],
@@ -16,9 +16,9 @@
     "id": "n3-q02",
     "pregunta": "¿Qué muestra el Estado de Resultados?",
     "opciones": [
-      "Los ingresos y gastos de un período, y la utilidad o pérdida resultante",
-      "Los activos y pasivos a una fecha",
-      "Solo el dinero que hay en el banco",
+      "Los ingresos y gastos de un período y la utilidad o pérdida",
+      "Los activos y pasivos de la empresa a una fecha determinada",
+      "Solo el dinero que hay en caja y en el banco al cierre",
       "Los aportes de los dueños"
     ],
     "correcta": 0,
@@ -30,7 +30,7 @@
     "pregunta": "¿Cuáles componen un juego completo de estados financieros según NIC 1?",
     "opciones": [
       "Situación financiera, resultados, cambios en el patrimonio, flujos de efectivo y notas",
-      "Balance de 8 columnas, Libro Diario y Libro Mayor",
+      "Balance de 8 columnas, Libro Diario, Libro Mayor, Registro de Compras y Ventas y notas",
       "Formulario 29 y Formulario 22",
       "Solo el Balance General y el Estado de Resultados"
     ],
@@ -42,10 +42,10 @@
     "id": "n3-q04",
     "pregunta": "Un activo se clasifica como corriente cuando…",
     "opciones": [
-      "Se espera realizar, vender o consumir dentro de los 12 meses siguientes (o del ciclo normal de operación)",
-      "Su valor es menor a $1.000.000",
+      "Se espera realizar, vender o consumir en los 12 meses siguientes (o en su ciclo normal)",
+      "Su valor es menor a $1.000.000 y se puede vender rápido en el mercado",
       "Se compró al contado",
-      "Se usará por muchos años en la empresa"
+      "Se usará durante muchos años en la empresa para producir o para vender sus productos"
     ],
     "correcta": 0,
     "explicacion": "Corriente significa de corto plazo: dinero, inventario, cuentas por cobrar e IVA crédito fiscal que se usarán o cobrarán pronto. Los bienes de uso por varios años son no corrientes.",
@@ -68,10 +68,10 @@
     "id": "n3-q06",
     "pregunta": "Un préstamo bancario que se pagará en 3 años se presenta como…",
     "opciones": [
-      "Pasivo no corriente (salvo las cuotas que vencen en los próximos 12 meses)",
-      "Pasivo corriente completo",
+      "Pasivo no corriente, salvo las cuotas que vencen en los próximos 12 meses",
+      "Pasivo corriente completo, porque toda deuda bancaria se considera de corto plazo",
       "Patrimonio",
-      "Activo no corriente"
+      "Activo no corriente, ya que el dinero se usará varios años"
     ],
     "correcta": 0,
     "explicacion": "La parte que vence después de 12 meses es no corriente. Las cuotas que vencen dentro del año se presentan como pasivo corriente. En el juego simplificamos y lo dejamos todo como no corriente.",
@@ -108,9 +108,9 @@
     "pregunta": "¿Qué es el resultado operacional?",
     "opciones": [
       "Margen bruto menos los gastos de administración y ventas",
-      "Ventas menos el IVA",
-      "El resultado después de impuestos",
-      "La diferencia entre activos y pasivos"
+      "Ventas menos el IVA débito fiscal del período",
+      "El resultado final del ejercicio después de impuestos",
+      "La diferencia entre activos y pasivos al cierre del año"
     ],
     "correcta": 0,
     "explicacion": "Mide si el negocio en sí (vender empanadas) es rentable, sin considerar cómo se financia la empresa (intereses) ni otros ingresos o gastos ajenos al giro.",
@@ -121,8 +121,8 @@
     "pregunta": "Los intereses que la empresa paga por un préstamo se presentan como…",
     "opciones": [
       "Gastos financieros, después del resultado operacional",
-      "Costo de ventas",
-      "Gastos de administración y ventas",
+      "Costo de ventas, junto con las compras de mercadería",
+      "Gastos de administración y ventas, antes del resultado operacional",
       "Pasivo no corriente"
     ],
     "correcta": 0,
@@ -134,7 +134,7 @@
     "pregunta": "¿Por qué el IVA Crédito Fiscal se presenta como activo corriente?",
     "opciones": [
       "Porque se usa para descontar del IVA Débito de los meses siguientes",
-      "Porque es un gasto de la empresa",
+      "Porque es un gasto de la empresa que se recupera al final del ejercicio",
       "Porque es un aporte de los dueños",
       "Porque se paga al SII en 5 años"
     ],
@@ -146,9 +146,9 @@
     "id": "n3-q12",
     "pregunta": "¿Qué relación hay entre el Estado de Resultados y el Balance General?",
     "opciones": [
-      "La utilidad o pérdida del Estado de Resultados se suma al Patrimonio del Balance General",
+      "La utilidad o pérdida del Estado de Resultados se suma al Patrimonio del Balance",
       "No tienen relación",
-      "El Balance General se calcula restando el Estado de Resultados",
+      "El Balance General se calcula restando el Estado de Resultados al total de activos",
       "El Estado de Resultados incluye todos los activos"
     ],
     "correcta": 0,
@@ -162,7 +162,7 @@
       "La empresa podría tener problemas para pagar sus deudas de corto plazo",
       "La empresa es muy rentable",
       "La empresa no tiene deudas",
-      "Hay un error: siempre deben ser iguales"
+      "Hay un error contable: ambos totales siempre deben ser exactamente iguales"
     ],
     "correcta": 0,
     "explicacion": "Las deudas que vencen pronto superan a los recursos que se convertirán en dinero pronto: es una alerta de liquidez. Lo verás en detalle con la razón corriente en el Nivel 6.",
@@ -186,8 +186,8 @@
     "pregunta": "¿Qué cuentas NO aparecen en el Balance General?",
     "opciones": [
       "Las de ingresos y gastos (aparecen en el Estado de Resultados)",
-      "Las de activo fijo",
-      "Las de patrimonio",
+      "Las de activo fijo, porque se presentan en una nota aparte",
+      "Las de patrimonio, que van en el estado de cambios en el patrimonio",
       "Las cuentas de IVA"
     ],
     "correcta": 0,
@@ -200,7 +200,7 @@
     "opciones": [
       "Que los gastos se agrupan según su función: costo de ventas, administración, ventas",
       "Que solo incluye las funciones del gerente",
-      "Que los gastos se agrupan por su naturaleza, como sueldos o depreciación",
+      "Que los gastos se agrupan por su naturaleza, como sueldos, arriendos o depreciación",
       "Que no incluye el costo de ventas"
     ],
     "correcta": 0,
@@ -238,7 +238,7 @@
     "pregunta": "¿Qué queda fuera del resultado operacional?",
     "opciones": [
       "Los intereses de los préstamos",
-      "El costo de ventas",
+      "El costo de ventas de los productos",
       "El arriendo del local",
       "Los sueldos"
     ],
@@ -263,10 +263,10 @@
     "id": "n3-q21",
     "pregunta": "¿Qué muestra el estado de cambios en el patrimonio?",
     "opciones": [
-      "Los movimientos del patrimonio: aportes, dividendos y resultado del período",
-      "Las ventas del año",
-      "Los flujos de caja",
-      "Los saldos de proveedores"
+      "Los movimientos del patrimonio: aportes, dividendos y resultado",
+      "Las ventas del año separadas por producto y por mes",
+      "Los flujos de efectivo de operación, inversión y financiamiento",
+      "Los saldos que se deben a cada uno de los proveedores"
     ],
     "correcta": 0,
     "explicacion": "Explica cómo pasó el patrimonio del saldo inicial al saldo final.",

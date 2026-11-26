@@ -3,9 +3,9 @@
     "id": "n7-q01",
     "pregunta": "¿Qué dice el principio del valor del dinero en el tiempo?",
     "opciones": [
-      "Un peso hoy vale más que un peso en el futuro, por la inflación, el riesgo y el costo de oportunidad",
-      "El dinero vale lo mismo hoy que en el futuro si se guarda en una caja fuerte",
-      "El dinero futuro siempre vale más porque gana intereses solo",
+      "Un peso hoy vale más que uno futuro, por la inflación, el riesgo y el costo de oportunidad",
+      "El dinero vale lo mismo hoy que en el futuro si se guarda en una caja fuerte, sin gastarlo",
+      "El dinero futuro siempre vale más porque gana intereses solo, aunque nadie lo invierta",
       "Solo importa para los bancos, no para las empresas"
     ],
     "correcta": 0,
@@ -30,7 +30,7 @@
     "pregunta": "¿Qué caracteriza al interés compuesto?",
     "opciones": [
       "Los intereses de cada período se suman al capital y generan nuevos intereses",
-      "Los intereses se pagan una sola vez al final y no cambian",
+      "Los intereses se calculan siempre sobre el capital inicial y se pagan una sola vez al final",
       "La tasa sube cada año",
       "Solo se usa en créditos en UF"
     ],
@@ -51,7 +51,7 @@
     "pregunta": "Un crédito en pesos chilenos normalmente se pacta con…",
     "opciones": [
       "Una tasa nominal, que incluye la inflación esperada",
-      "Una tasa real, porque el peso se reajusta solo",
+      "Una tasa real, porque el peso chileno se reajusta solo con el IPC",
       "Una tasa en UTM",
       "Ninguna tasa"
     ],
@@ -71,9 +71,9 @@
     "id": "n7-q07",
     "pregunta": "¿Cómo se reajusta la UF?",
     "opciones": [
-      "Cada día, entre el 10 de un mes y el 9 del siguiente, según la variación del IPC del mes anterior",
-      "Una vez al año, según el dólar",
-      "Según la tasa de interés de los bancos",
+      "Cada día, del 10 de un mes al 9 del siguiente, según el IPC del mes anterior",
+      "Una vez al año, según lo que haya subido el dólar durante ese período",
+      "Según la tasa de interés de los bancos que publica cada mes el Banco Central de Chile",
       "No se reajusta: siempre vale lo mismo"
     ],
     "correcta": 0,
@@ -106,7 +106,7 @@
     "pregunta": "¿Qué es el «tiempo exacto» al contar un plazo?",
     "opciones": [
       "Contar los días reales del calendario, sin contar el día inicial",
-      "Suponer que todos los meses tienen 30 días",
+      "Suponer que todos los meses tienen 30 días y que el año completo tiene 360",
       "Contar solo los días hábiles",
       "Redondear el plazo a meses completos"
     ],
@@ -120,7 +120,7 @@
     "opciones": [
       "Pasar el plazo a años dividiendo los meses por 12 (o la tasa a mensual)",
       "Multiplicar la tasa por 12",
-      "Nada: se pueden mezclar unidades",
+      "Nada: se pueden mezclar las unidades de tiempo porque el resultado no cambia",
       "Sumar 12 al plazo"
     ],
     "correcta": 0,
@@ -155,8 +155,8 @@
     "id": "n7-q15",
     "pregunta": "¿En qué se diferencian el descuento comercial y el racional?",
     "opciones": [
-      "El comercial se calcula sobre el valor nominal; el racional, sobre el valor que se recibe hoy",
-      "El comercial usa interés compuesto y el racional, simple",
+      "El comercial se calcula sobre el valor nominal; el racional, sobre el valor actual",
+      "El comercial usa interés compuesto y el racional, interés simple, para el mismo plazo y tasa",
       "El racional siempre es mayor que el comercial",
       "Son lo mismo con distinto nombre"
     ],
@@ -196,7 +196,7 @@
   {
     "id": "n7-q19",
     "pregunta": "¿Cuál es la tasa efectiva anual de 12% nominal capitalizable mensualmente?",
-    "opciones": ["12,68%", "12%", "13,2%", "144%"],
+    "opciones": ["12,68%", "12,00%", "13,20%", "144%"],
     "correcta": 0,
     "explicacion": "TEA = (1 + 0,12/12)^12 − 1 = 1,01^12 − 1 = 12,68%.",
     "fuente": "Matemática financiera: tasas equivalentes"
@@ -205,9 +205,9 @@
     "id": "n7-q20",
     "pregunta": "¿Cuándo dos tasas son equivalentes?",
     "opciones": [
-      "Cuando, con distinta capitalización, producen el mismo monto en el mismo plazo",
+      "Cuando, con distinta capitalización, dan el mismo monto en el mismo plazo",
       "Cuando tienen el mismo número",
-      "Cuando las publica el mismo banco",
+      "Cuando las publica el mismo banco el mismo día para el mismo tipo de crédito",
       "Cuando una es el doble de la otra"
     ],
     "correcta": 0,
@@ -227,7 +227,7 @@
     "pregunta": "¿Qué es una anualidad en matemática financiera?",
     "opciones": [
       "Una serie de pagos iguales hechos a intervalos regulares",
-      "Un pago que se hace solo una vez al año",
+      "Un pago que se hace solo una vez al año, en la fecha de aniversario del crédito",
       "El interés de un año completo",
       "Un impuesto anual"
     ],
@@ -253,7 +253,7 @@
     "pregunta": "En un crédito con cuota fija (sistema francés), a medida que pasan las cuotas…",
     "opciones": [
       "El interés de cada cuota baja y la amortización sube",
-      "El interés sube y la amortización baja",
+      "El interés de cada cuota sube y la amortización baja",
       "Interés y amortización son siempre iguales",
       "La cuota baja cada mes"
     ],
@@ -267,7 +267,7 @@
     "opciones": [
       "Que rinde más que el 12% exigido: conviene hacerlo",
       "Que pierde plata",
-      "Que rinde exactamente 12%",
+      "Que rinde exactamente el 12% exigido, ni más ni menos",
       "Que la inversión inicial es cero"
     ],
     "correcta": 0,

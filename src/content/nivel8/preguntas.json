@@ -4,7 +4,7 @@
     "pregunta": "¿Cuál es uno de los objetivos del Marco Conceptual de las NIIF?",
     "opciones": [
       "Ayudar al consejo emisor (IASB) a desarrollar futuras normas",
-      "Reemplazar a las normas específicas cuando haya conflicto",
+      "Reemplazar a las normas específicas cuando haya conflicto entre ellas",
       "Elaborar los informes internos para la gerencia",
       "Fijar las tasas de impuesto de cada país"
     ],
@@ -39,7 +39,7 @@
     "opciones": [
       "Que la entidad seguirá operando en el futuro previsible",
       "Que la empresa siempre tendrá utilidades",
-      "Que la empresa se liquidará al final del año",
+      "Que la empresa se liquidará al final de cada año contable",
       "Que el dueño trabaja todos los días"
     ],
     "correcta": 0,
@@ -50,10 +50,10 @@
     "id": "n8-q05",
     "pregunta": "Según el Marco Conceptual, un activo es…",
     "opciones": [
-      "Un recurso controlado por la empresa, que viene de hechos pasados y del que se esperan beneficios económicos futuros",
-      "Cualquier bien físico que la empresa tenga en su bodega",
+      "Un recurso que controla la empresa, que viene de hechos pasados y dará beneficios futuros",
+      "Cualquier bien físico que la empresa tenga en su bodega, aunque sea de un tercero",
       "Solo el dinero en caja y banco",
-      "Un derecho que no necesita estar ligado a un hecho pasado"
+      "Un derecho que no necesita estar ligado a un hecho pasado ni a un beneficio económico"
     ],
     "correcta": 0,
     "explicacion": "Por eso los gastos de organización no son activos bajo NIIF: no hay un recurso controlado que genere beneficios.",
@@ -63,10 +63,10 @@
     "id": "n8-q06",
     "pregunta": "¿Cuál es el propósito principal de la NIIF 1?",
     "opciones": [
-      "Que los primeros estados bajo NIIF tengan información de alta calidad, transparente y comparable",
+      "Que los primeros estados bajo NIIF sean de alta calidad, transparentes y comparables",
       "Permitir aplicar solo algunas NIIF los primeros años",
       "Reemplazar la norma local sin necesidad de comparativos",
-      "Aplicar versiones antiguas de las NIIF durante la transición"
+      "Aplicar versiones antiguas de las NIIF durante toda la transición, para hacerla más simple"
     ],
     "correcta": 0,
     "explicacion": "Además, la información debe ser un buen punto de partida y prepararse a un costo que no supere sus beneficios.",
@@ -84,10 +84,10 @@
     "id": "n8-q08",
     "pregunta": "En la NIIF 1, ¿cómo se aplican las normas en el balance de apertura?",
     "opciones": [
-      "De forma retrospectiva, con todas las NIIF vigentes a la fecha de cierre de los primeros estados NIIF",
+      "En forma retrospectiva, con las NIIF vigentes al cierre de los primeros estados NIIF",
       "Solo de aquí en adelante, sin tocar los saldos",
       "Con las versiones de las NIIF vigentes el año en que se fundó la empresa",
-      "A elección de la empresa, norma por norma"
+      "A elección de la empresa, norma por norma, según lo que más le convenga en cada caso"
     ],
     "correcta": 0,
     "explicacion": "Es como si siempre se hubiera aplicado NIIF, salvo las exenciones y excepciones que la misma NIIF 1 permite.",
@@ -98,7 +98,7 @@
     "pregunta": "¿Dónde se registran los ajustes que resultan de adoptar las NIIF por primera vez?",
     "opciones": [
       "Directamente en patrimonio (resultados acumulados) a la fecha de transición",
-      "En el resultado del primer año bajo NIIF",
+      "En el resultado del primer año bajo NIIF, como un ingreso o gasto extraordinario",
       "En una cuenta de pasivo transitoria",
       "No se registran, solo se informan"
     ],
@@ -112,7 +112,7 @@
     "opciones": [
       "Del patrimonio y del resultado entre la norma anterior y las NIIF",
       "Solo la conciliación bancaria",
-      "Ninguna: basta con declarar que se adoptaron las NIIF",
+      "Ninguna: basta con declarar en las notas que se adoptaron las NIIF",
       "La conciliación entre el resultado contable y la RLI"
     ],
     "correcta": 0,
@@ -123,8 +123,8 @@
     "id": "n8-q11",
     "pregunta": "¿Qué es el «costo atribuido» en la NIIF 1?",
     "opciones": [
-      "Un monto, como el valor razonable a la fecha de transición, que se usa como costo del activo fijo desde ese momento",
-      "El costo que el auditor le atribuye a su trabajo",
+      "Un monto, como el valor razonable a la transición, que pasa a ser el costo del activo",
+      "El costo que el auditor le atribuye a su trabajo de revisar la adopción de las NIIF",
       "El precio de compra original sin depreciación",
       "El costo de los inventarios vendidos"
     ],
@@ -136,8 +136,8 @@
     "id": "n8-q12",
     "pregunta": "En la transición, ¿qué pasa con las estimaciones hechas con la norma anterior (por ejemplo, la vida útil)?",
     "opciones": [
-      "Deben ser coherentes con las anteriores, salvo que hubiera un error: no se rehacen con información posterior",
-      "Se rehacen con todo lo que se sabe hoy",
+      "Deben ser coherentes con las anteriores, salvo error: no se rehacen con datos posteriores",
+      "Se rehacen con todo lo que se sabe hoy, porque así el balance de apertura es más exacto",
       "Se eliminan",
       "Se cambian por las del SII"
     ],
@@ -157,9 +157,9 @@
     "id": "n8-q14",
     "pregunta": "¿En qué se diferenciaba el método Pro-forma del Full IFRS en la adopción chilena?",
     "opciones": [
-      "El Pro-forma permitía presentar los trimestrales con la norma local y el anual comparativo bajo NIIF",
+      "El Pro-forma permitía trimestrales con norma local y el anual comparativo bajo NIIF",
       "El Pro-forma no exigía comparativos",
-      "El Full IFRS permitía seguir con PCGA todo el año",
+      "El Full IFRS permitía seguir con PCGA todo el año y cambiar a NIIF recién en el balance anual",
       "No hay diferencia"
     ],
     "correcta": 0,
@@ -179,7 +179,7 @@
     "pregunta": "¿Por qué el IVA crédito fiscal no forma parte del costo de un activo fijo?",
     "opciones": [
       "Porque es recuperable: se descuenta del IVA débito",
-      "Porque el IVA siempre es un gasto",
+      "Porque el IVA siempre es un gasto del período en que se compra",
       "Porque lo paga el proveedor",
       "Sí forma parte del costo"
     ],
@@ -193,7 +193,7 @@
     "opciones": [
       "Revaluar con regularidad todos los activos de esa clase",
       "Revaluar solo el activo de mayor valor",
-      "Cambiar de modelo cada año según convenga",
+      "Cambiar de modelo cada año según lo que más convenga",
       "Revaluar solo los activos nuevos"
     ],
     "correcta": 0,
@@ -214,7 +214,7 @@
     "opciones": [
       "Se tiene para obtener rentas o plusvalía",
       "Se usa en la producción",
-      "Se vende en el giro normal del negocio",
+      "Se vende en el giro normal del negocio, como mercadería",
       "Se usa para la administración"
     ],
     "correcta": 0,
@@ -226,7 +226,7 @@
     "pregunta": "¿Cuáles son los dos modelos de medición posterior de las propiedades de inversión?",
     "opciones": [
       "El modelo del costo y el del valor razonable",
-      "Revaluación y deterioro",
+      "El modelo de revaluación y el de deterioro",
       "Revaluación y depreciación",
       "Costo y depreciación"
     ],
@@ -238,9 +238,9 @@
     "id": "n8-q21",
     "pregunta": "¿Cómo se mide un activo no corriente mantenido para la venta (NIIF 5)?",
     "opciones": [
-      "Al menor entre su importe en libros y su valor razonable menos los costos de venta",
+      "Al menor entre su importe en libros y su valor razonable menos costos de venta",
       "Siempre a su costo original",
-      "Al mayor entre su costo y su valor razonable",
+      "Al mayor entre su costo y su valor razonable, para mostrar su valor más actualizado",
       "Al valor que diga el comprador"
     ],
     "correcta": 0,
@@ -251,8 +251,8 @@
     "id": "n8-q22",
     "pregunta": "Según la NIC 8, ¿cómo se aplica un cambio voluntario de política contable?",
     "opciones": [
-      "De forma retrospectiva, ajustando los períodos anteriores",
-      "Solo desde la fecha en que lo aprueba la gerencia",
+      "En forma retrospectiva, ajustando los períodos anteriores",
+      "Solo desde la fecha en que lo aprueba la gerencia general",
       "Solo en el período actual",
       "Solo si la empresa cambia de giro"
     ],
@@ -266,7 +266,7 @@
     "opciones": [
       "Reexpresar los comparativos y ajustar los saldos iniciales afectados",
       "Corregirlo solo si lo exige el regulador",
-      "Ignorarlo si no afecta el resultado de este año",
+      "Ignorarlo si no afecta el resultado de este año ni el patrimonio actual",
       "Registrarlo como gasto del año actual"
     ],
     "correcta": 0,
@@ -279,7 +279,7 @@
     "opciones": [
       "Un componente cuyos resultados revisa la máxima autoridad para decidir y asignar recursos",
       "Una línea de productos de exportación",
-      "Un área definida solo por el tamaño de sus ingresos",
+      "Un área definida solo por el tamaño de sus ingresos, sin mirar quién revisa sus resultados",
       "Una sucursal ubicada en otra región"
     ],
     "correcta": 0,
@@ -292,7 +292,7 @@
     "opciones": [
       "Estados financieros condensados y notas explicativas seleccionadas",
       "Solo el estado de resultados",
-      "Un informe de sostenibilidad y la memoria anual",
+      "Un informe de sostenibilidad y la memoria anual con todos sus anexos",
       "Una proyección a cinco años"
     ],
     "correcta": 0,

@@ -1048,3 +1048,25 @@ describe('repaso de conceptos', () => {
     expect(migrar({ conceptos: { n1: { mejor: 'x' } } }).conceptos.n1.mejor).toBe(0);
   });
 });
+
+describe('trivia y situaciones', () => {
+  const archivos = import.meta.glob<{ id: string; opciones: string[]; correcta: number }[]>(
+    '../content/nivel*/{preguntas,situaciones}.json',
+    { eager: true, import: 'default' },
+  );
+  const preguntas = Object.values(archivos).flat();
+
+  it('el largo de las alternativas no delata la respuesta completa', () => {
+    expect(preguntas.length).toBeGreaterThan(300);
+    let laMasLarga = 0;
+    for (const p of preguntas) {
+      const c = p.opciones[p.correcta].length;
+      const otras = p.opciones.filter((_, i) => i !== p.correcta).map((t) => t.length);
+      // Nunca mucho más larga que la alternativa incorrecta más larga.
+      expect(c / Math.max(...otras), p.id).toBeLessThanOrEqual(1.1);
+      if (c > Math.max(...otras)) laMasLarga++;
+    }
+    // Estrictamente la más larga en a lo más el 40% del banco.
+    expect(laMasLarga / preguntas.length).toBeLessThanOrEqual(0.4);
+  });
+});

@@ -4,7 +4,7 @@
     "pregunta": "La ferretería tiene $4.000.000 de «gastos de puesta en marcha» como activo. Al pasar a NIIF, ¿qué haces?",
     "opciones": [
       "Los eliminas contra resultados acumulados: no son un activo bajo NIIF",
-      "Los mantienes y los amortizas en 5 años",
+      "Los mantienes en el activo y los amortizas en 5 años, como antes",
       "Los pasas a propiedad de inversión",
       "Los registras como gasto del año actual"
     ],
@@ -18,7 +18,7 @@
     "opciones": [
       "Reclasificarlo a propiedad de inversión (NIC 40)",
       "Eliminarlo",
-      "Pasarlo a inventario",
+      "Pasarlo a inventario, porque se puede vender",
       "Ninguno"
     ],
     "correcta": 0,
@@ -32,7 +32,7 @@
       "Usar su valor razonable a la fecha de transición como costo atribuido",
       "Dejarlo fuera del balance",
       "Registrarlo en $1",
-      "Usar el avalúo fiscal sin más"
+      "Usar el avalúo fiscal sin más, porque es el único valor oficial disponible"
     ],
     "correcta": 0,
     "explicacion": "Es la exención de costo atribuido: desde ahí se deprecia normalmente.",
@@ -43,7 +43,7 @@
     "pregunta": "La empresa decide que las máquinas durarán 8 años en vez de 10. ¿Cómo se trata?",
     "opciones": [
       "Cambio de estimación: se aplica de aquí en adelante (prospectivo)",
-      "Cambio de política: se reexpresan los años anteriores",
+      "Cambio de política: se reexpresan los años anteriores con la nueva vida útil",
       "Error: se corrigen los saldos iniciales",
       "No se registra"
     ],
@@ -68,9 +68,9 @@
     "id": "n8-s06",
     "pregunta": "El directorio aprobó vender un camión, ya se busca comprador y se espera venderlo en 6 meses. ¿Qué cambia?",
     "opciones": [
-      "Se clasifica como mantenido para la venta, deja de depreciarse y se mide al menor entre libros y valor razonable menos costos de venta",
+      "Pasa a mantenido para la venta, deja de depreciarse y se mide al menor entre libros y valor razonable menos costos",
       "Se sigue depreciando igual",
-      "Se da de baja de inmediato con pérdida",
+      "Se da de baja de inmediato con una pérdida por la diferencia entre su valor libro y el precio que se espera",
       "Se pasa a inventario"
     ],
     "correcta": 0,
@@ -83,7 +83,7 @@
     "opciones": [
       "No cambia: suben activos y pasivos por el mismo monto",
       "Baja $20.000.000",
-      "Sube $20.000.000",
+      "Sube $20.000.000, porque el derecho de uso es un activo nuevo",
       "Baja $40.000.000"
     ],
     "correcta": 0,
@@ -97,7 +97,7 @@
       "Indicar claramente que esas cifras no están preparadas bajo NIIF",
       "Nada, se pueden mezclar",
       "Eliminarlas de la memoria",
-      "Reexpresarlas todas obligatoriamente"
+      "Reexpresarlas todas obligatoriamente bajo NIIF, aunque no se pida"
     ],
     "correcta": 0,
     "explicacion": "La información histórica con la norma anterior se puede mostrar, pero rotulada como tal.",

@@ -3,8 +3,8 @@
     "id": "n5-s01",
     "pregunta": "La Tía Rosa dice: \"La utilidad contable fue $50 millones, así que pagamos 27% de eso\". ¿Qué le respondes?",
     "opciones": [
-      "Primero hay que calcular la RLI: agregar gastos rechazados y deducir lo que la ley permite",
-      "Tiene razón: el impuesto es siempre 27% de la utilidad contable",
+      "Primero hay que calcular la RLI: agregar gastos rechazados y deducir lo que permite la ley",
+      "Tiene razón: el impuesto es siempre un 27% de la utilidad contable, sin ningún ajuste previo",
       "El impuesto es 19% de las ventas",
       "No se paga impuesto si hubo PPM"
     ],
@@ -17,7 +17,7 @@
     "pregunta": "El gerente compró un auto para uso de su familia con fondos de la empresa y lo registró como gasto. ¿Qué pasa tributariamente?",
     "opciones": [
       "Es gasto rechazado: se agrega a la RLI y tiene la tributación especial del art. 21",
-      "Es gasto aceptado porque hay factura",
+      "Es gasto aceptado porque hay factura a nombre de la empresa y el auto quedó en el activo fijo",
       "Se deduce de la RLI",
       "No tiene efecto"
     ],
@@ -38,7 +38,7 @@
     "pregunta": "En marzo de este año se pagó una demanda que se había provisionado (y agregado) el año pasado. Para la RLI de este año…",
     "opciones": [
       "Se deduce, porque recién ahora se pagó y no está en el resultado del año",
-      "Se agrega otra vez",
+      "Se agrega otra vez, porque sigue siendo una provisión aunque ya se haya pagado",
       "No tiene efecto",
       "Se paga 40% de impuesto"
     ],
@@ -61,7 +61,7 @@
       "Como un activo (anticipo de impuesto) que se descuenta del impuesto en abril",
       "Como gasto del mes",
       "Como ingreso",
-      "Como una deuda con el SII"
+      "Como una deuda con el SII que se paga en cuotas durante el año siguiente al del F29"
     ],
     "correcta": 0,
     "explicacion": "Es un pago anticipado: un derecho a imputarlo contra el impuesto anual.",

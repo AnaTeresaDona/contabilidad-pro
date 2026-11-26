@@ -3,8 +3,8 @@
     "id": "n4b-q01",
     "pregunta": "¿Qué empresas deben aplicar las NIIF completas (plenas) en vez de la NIIF para las PYMES?",
     "opciones": [
-      "Las que tienen obligación pública de rendir cuentas, como las que emiten valores que se transan en bolsa",
-      "Todas las empresas con más de 10 trabajadores",
+      "Las que tienen obligación pública de rendir cuentas, como las que transan valores en bolsa",
+      "Todas las empresas con más de 10 trabajadores o con ventas sobre cierto monto anual",
       "Solo las empresas extranjeras",
       "Las empresas que no tienen deudas"
     ],
@@ -16,8 +16,8 @@
     "id": "n4b-q02",
     "pregunta": "¿Qué es la CMF?",
     "opciones": [
-      "La Comisión para el Mercado Financiero, que regula y fiscaliza el mercado de valores, seguros y bancos en Chile",
-      "El servicio que cobra los impuestos",
+      "La Comisión para el Mercado Financiero, que fiscaliza valores, seguros y bancos en Chile",
+      "El servicio público que cobra los impuestos y revisa las declaraciones de renta de las empresas",
       "Un banco del Estado",
       "La bolsa de comercio de Santiago"
     ],
@@ -29,10 +29,10 @@
     "id": "n4b-q03",
     "pregunta": "¿Qué es un hecho esencial?",
     "opciones": [
-      "Información relevante que podría influir en las decisiones de los inversionistas y que debe informarse de inmediato al mercado",
+      "Información relevante para los inversionistas, que debe comunicarse de inmediato al mercado",
       "Cualquier compra de mercaderías",
       "El pago mensual de sueldos",
-      "Un error contable menor"
+      "Un error contable menor que se corrige en el cierre y se explica en las notas del año"
     ],
     "correcta": 0,
     "explicacion": "Por ejemplo, una gran adquisición, la renuncia del gerente general o un juicio importante. Debe divulgarse de forma veraz, suficiente y oportuna.",
@@ -42,10 +42,10 @@
     "id": "n4b-q04",
     "pregunta": "¿Qué es usar información privilegiada?",
     "opciones": [
-      "Comprar o vender valores aprovechando información relevante que el mercado todavía no conoce",
+      "Comprar o vender valores aprovechando información relevante que el mercado aún no conoce",
       "Leer los estados financieros publicados",
       "Comprar acciones en la bolsa",
-      "Pedir información a la CMF"
+      "Pedir información a la CMF sobre una empresa antes de invertir en sus acciones o bonos"
     ],
     "correcta": 0,
     "explicacion": "Quien conoce información privilegiada debe guardar reserva y no puede usarla para su beneficio ni para el de otros. Es una infracción grave.",
@@ -57,7 +57,7 @@
     "opciones": [
       "30% de la utilidad líquida del ejercicio, salvo acuerdo unánime de las acciones emitidas",
       "10% de las ventas",
-      "50% del patrimonio",
+      "50% del patrimonio, repartido en partes iguales entre los accionistas mayoritarios del año",
       "No existe mínimo"
     ],
     "correcta": 0,
@@ -71,7 +71,7 @@
       "Reconoce un activo por derecho de uso y un pasivo por arrendamiento",
       "Solo como gasto mensual de arriendo",
       "Como un activo fijo comprado al contado",
-      "No se registra hasta el final del contrato"
+      "No se registra nada en el balance hasta que termina el contrato de arriendo"
     ],
     "correcta": 0,
     "explicacion": "Salvo arriendos de corto plazo (12 meses o menos) o de bajo valor, el arrendatario reconoce el derecho de uso y la obligación de pago en el balance.",
@@ -81,10 +81,10 @@
     "id": "n4b-q07",
     "pregunta": "¿Cómo se mide inicialmente el pasivo por arrendamiento?",
     "opciones": [
-      "Al valor presente de los pagos pendientes, descontados a la tasa del arrendamiento",
+      "Al valor presente de los pagos pendientes, descontados a la tasa del arriendo",
       "A la suma simple de todas las cuotas",
       "A la primera cuota",
-      "Al valor comercial del local"
+      "Al valor comercial del local según una tasación hecha al firmar el contrato"
     ],
     "correcta": 0,
     "explicacion": "Se descuentan las cuotas futuras. Por eso, cada mes la cuota se divide entre interés (gasto financiero) y capital (disminuye el pasivo).",
@@ -97,7 +97,7 @@
       "El mayor entre su valor razonable menos costos de venta y su valor en uso",
       "El menor entre su costo y su precio de venta",
       "Su costo histórico",
-      "Lo que se pagó por él más el IVA"
+      "Lo que se pagó por él más el IVA y los gastos de traslado e instalación"
     ],
     "correcta": 0,
     "explicacion": "La empresa puede vender el activo o seguir usándolo: el importe recuperable es la mejor de esas dos alternativas. Si el valor libro lo supera, hay deterioro.",
@@ -107,8 +107,8 @@
     "id": "n4b-q09",
     "pregunta": "Una diferencia entre NIIF plenas y NIIF para las PYMES: los intereses de un préstamo para construir una planta…",
     "opciones": [
-      "En NIIF plenas se capitalizan en el costo de la planta; en PYMES se llevan a gasto",
-      "Siempre se llevan a gasto en ambas",
+      "En NIIF plenas se suman al costo de la planta; en PYMES se llevan a gasto",
+      "Siempre se llevan a gasto en ambas normas, en el período en que se devengan",
       "Siempre se capitalizan en ambas",
       "No se registran"
     ],
@@ -120,9 +120,9 @@
     "id": "n4b-q10",
     "pregunta": "Otra diferencia: los costos de desarrollo de una nueva app de pedidos…",
     "opciones": [
-      "En NIIF plenas pueden reconocerse como intangible si cumplen ciertos criterios; en PYMES se llevan a gasto",
+      "En NIIF plenas pueden ser intangible si cumplen criterios; en PYMES son gasto",
       "Siempre son gasto en NIIF plenas",
-      "Siempre son activo en PYMES",
+      "Siempre son activo en PYMES, porque la app va a generar ventas y beneficios a futuro",
       "Se registran como patrimonio"
     ],
     "correcta": 0,
@@ -136,7 +136,7 @@
       "Cuánta utilidad corresponde a cada acción ordinaria en circulación",
       "El precio de la acción en la bolsa",
       "El dividendo pagado por acción",
-      "El patrimonio dividido por el número de accionistas"
+      "El patrimonio total dividido por el número de accionistas registrados"
     ],
     "correcta": 0,
     "explicacion": "Es la utilidad atribuible a los accionistas dividida por el promedio ponderado de acciones. Es obligatoria para las entidades cuyas acciones se transan públicamente.",
@@ -161,7 +161,7 @@
     "opciones": [
       "Una empresa de auditoría externa inscrita en el registro de la CMF",
       "El gerente general",
-      "El contador interno de la empresa",
+      "El contador interno de la empresa, con la firma del directorio",
       "Nadie: la auditoría es voluntaria"
     ],
     "correcta": 0,
@@ -174,7 +174,7 @@
     "opciones": [
       "Dentro del cuatrimestre siguiente a la fecha del balance",
       "Antes de terminar el año",
-      "Cuando el gerente lo decida",
+      "Cuando el gerente general lo decida, sin un plazo legal",
       "Cada mes"
     ],
     "correcta": 0,
@@ -185,9 +185,9 @@
     "id": "n4b-q15",
     "pregunta": "¿Qué es el valor razonable según NIIF 13?",
     "opciones": [
-      "El precio que se recibiría por vender un activo en una transacción ordenada entre participantes del mercado",
+      "El precio que se recibiría al vender un activo en una transacción ordenada de mercado",
       "Lo que la empresa pagó originalmente",
-      "El valor que estima el dueño",
+      "El valor que estima el dueño según lo que le costó y lo que espera ganar con él",
       "El avalúo fiscal del SII"
     ],
     "correcta": 0,
@@ -201,7 +201,7 @@
       "Los de corto plazo (12 meses o menos) y los de activos de bajo valor",
       "Todos los arriendos de locales",
       "Ninguno",
-      "Solo los arriendos pagados en dólares"
+      "Solo los arriendos pagados en dólares o en otra moneda extranjera"
     ],
     "correcta": 0,
     "explicacion": "Son las dos exenciones prácticas de la norma. Por ejemplo, el arriendo de una impresora o un contrato de 6 meses.",
@@ -214,7 +214,7 @@
       "El valor presente de los flujos futuros que generará usándolo",
       "Su precio de venta",
       "Su costo histórico",
-      "Su valor libro"
+      "Su valor libro, es decir, el costo menos la depreciación"
     ],
     "correcta": 0,
     "explicacion": "Junto con el valor razonable menos costos de venta, sirve para calcular el importe recuperable.",
@@ -224,9 +224,9 @@
     "id": "n4b-q18",
     "pregunta": "¿En qué plazo se deprecia normalmente el activo por derecho de uso?",
     "opciones": [
-      "En el plazo del arrendamiento (o la vida útil, si es menor)",
+      "En el plazo del arriendo (o la vida útil, si es menor)",
       "En 50 años",
-      "No se deprecia",
+      "No se deprecia, porque el activo no es de la empresa",
       "En un mes"
     ],
     "correcta": 0,
@@ -239,7 +239,7 @@
     "opciones": [
       "Saldo del pasivo × tasa mensual",
       "Cuota × 12",
-      "Valor del local × 1%",
+      "Valor comercial del local × 1%",
       "Cuota ÷ plazo"
     ],
     "correcta": 0,
@@ -278,7 +278,7 @@
     "opciones": [
       "Sí: se descuentan del mínimo que falta repartir",
       "No, siempre se suman aparte",
-      "Solo si son en acciones",
+      "Solo si se pagaron en acciones y no en dinero",
       "No existen dividendos provisorios"
     ],
     "correcta": 0,

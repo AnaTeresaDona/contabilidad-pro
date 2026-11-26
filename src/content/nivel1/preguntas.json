@@ -16,8 +16,8 @@
     "id": "n1-q02",
     "pregunta": "¿Qué dice el principio de la partida doble?",
     "opciones": [
-      "Cada operación se registra dos veces en el mismo libro",
-      "Toda operación afecta al menos dos cuentas, y el total del Debe es igual al total del Haber",
+      "Cada operación se registra dos veces en el mismo libro, una al Debe y otra al Haber",
+      "Toda operación afecta al menos dos cuentas y el Debe total iguala al Haber total",
       "Los activos siempre son el doble de los pasivos",
       "Cada asiento debe ser revisado por dos contadores"
     ],
@@ -55,9 +55,9 @@
     "id": "n1-q05",
     "pregunta": "¿Por qué lado se registra un Gasto?",
     "opciones": [
-      "Haber, porque es dinero que sale",
+      "Haber, porque es dinero que sale de la caja de la empresa",
       "Debe, porque los gastos disminuyen el patrimonio",
-      "En el Pasivo",
+      "En el Pasivo, porque se debe pagar después",
       "No se registra hasta pagarlo"
     ],
     "correcta": 1,
@@ -161,7 +161,7 @@
     "opciones": [
       "La empresa tiene deudas",
       "La suma del Debe es mayor que la suma del Haber",
-      "La suma del Haber es mayor que la del Debe",
+      "La suma del Haber es mayor que la suma del Debe",
       "Su saldo es negativo"
     ],
     "correcta": 1,
@@ -188,7 +188,7 @@
       "Aumenta un activo y disminuye un pasivo",
       "Disminuye un activo y disminuye un pasivo",
       "Disminuye un activo y aumenta un gasto",
-      "Aumenta un pasivo"
+      "Aumenta un pasivo y disminuye el patrimonio"
     ],
     "correcta": 1,
     "explicacion": "Sale dinero (disminuye Banco o Caja) y se extingue la deuda (disminuye Proveedores). Pagar una deuda no es un gasto: el gasto se registró cuando se compró.",
@@ -212,7 +212,7 @@
     "pregunta": "¿Cuál de estos NO es uno de los cinco elementos de la contabilidad?",
     "opciones": [
       "Patrimonio",
-      "Gastos",
+      "Gastos del año",
       "Presupuesto",
       "Ingresos"
     ],
@@ -237,10 +237,10 @@
     "id": "n1-q19",
     "pregunta": "¿Qué es un asiento contable?",
     "opciones": [
-      "El registro de una operación, con las cuentas que cambian y sus montos al Debe y al Haber",
-      "Una factura de compra",
-      "El saldo final de una cuenta",
-      "Un informe para el SII"
+      "El registro de una operación con sus cuentas y montos al Debe y al Haber",
+      "Una factura de compra que se archiva junto a los libros de la empresa",
+      "El saldo final que muestra una cuenta al cerrar el mes",
+      "Un informe mensual que la empresa envía al SII con todas sus ventas y compras"
     ],
     "correcta": 0,
     "explicacion": "Cada operación se registra como un asiento en el Libro Diario, y siempre cuadra (Debe = Haber).",
@@ -251,9 +251,9 @@
     "pregunta": "Pagar con transferencia una deuda con un proveedor, ¿es un gasto?",
     "opciones": [
       "No: solo disminuyen el banco y la deuda",
-      "Sí, porque sale dinero",
-      "Sí, es costo de ventas",
-      "Depende del monto"
+      "Sí, porque sale dinero de la cuenta corriente",
+      "Sí, se registra como costo de ventas del mes",
+      "Depende del monto que se le pague al proveedor"
     ],
     "correcta": 0,
     "explicacion": "El gasto (o la compra de mercadería) se registró cuando se compró. Al pagar solo se cancela la deuda.",
@@ -290,9 +290,9 @@
     "pregunta": "¿Qué cuentas suelen tener saldo acreedor?",
     "opciones": [
       "Pasivos, Patrimonio e Ingresos",
-      "Activos y Gastos",
-      "Solo Caja y Banco",
-      "Todas las cuentas"
+      "Activos y Gastos, que crecen por el Haber",
+      "Solo Caja, Banco y Clientes",
+      "Todas las cuentas del balance por igual"
     ],
     "correcta": 0,
     "explicacion": "Como aumentan por el Haber, normalmente su lado Haber es mayor.",
@@ -304,8 +304,8 @@
     "opciones": [
       "Acreedores varios",
       "Proveedores",
-      "Clientes",
-      "Capital"
+      "Clientes por cobrar",
+      "Capital pagado"
     ],
     "correcta": 0,
     "explicacion": "Proveedores se reserva para deudas por mercaderías. Las compras de activo fijo o servicios van a Acreedores varios.",

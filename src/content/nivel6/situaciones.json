@@ -3,10 +3,10 @@
     "id": "n6-s01",
     "pregunta": "La razón corriente es 1,6 pero la prueba ácida es 0,5. ¿Qué te dice?",
     "opciones": [
-      "La liquidez depende mucho del inventario: sin venderlo, no alcanza para pagar las deudas de corto plazo",
+      "La liquidez depende del inventario: sin venderlo, no alcanza para la deuda de corto plazo",
       "La empresa tiene demasiada caja",
       "La empresa no tiene inventario",
-      "Ambos indicadores son excelentes"
+      "Ambos indicadores son excelentes, porque la razón corriente es mayor que 1 y eso es suficiente"
     ],
     "correcta": 0,
     "explicacion": "La gran diferencia entre ambas razones es el inventario. Si se vende lento o pierde valor, la empresa tendrá problemas.",
@@ -16,9 +16,9 @@
     "id": "n6-s02",
     "pregunta": "La utilidad del año fue $80 millones, pero el flujo operacional fue −$20 millones. ¿Qué es lo más probable?",
     "opciones": [
-      "Aumentaron mucho los clientes o el inventario: la utilidad quedó atrapada en capital de trabajo",
+      "Aumentaron los clientes o el inventario: la utilidad quedó atrapada en capital de trabajo",
       "La empresa tuvo pérdidas",
-      "La depreciación fue muy alta",
+      "La depreciación fue muy alta y se restó como salida de dinero en el flujo de operación",
       "Pagó un dividendo grande"
     ],
     "correcta": 0,
@@ -29,8 +29,8 @@
     "id": "n6-s03",
     "pregunta": "El banco ve una deuda/patrimonio de 3,5 veces y una cobertura de intereses de 1,2. ¿Le prestaría más?",
     "opciones": [
-      "Probablemente no: la empresa está muy endeudada y apenas cubre sus intereses",
-      "Sí, porque la deuda es alta y eso es bueno",
+      "Probablemente no: está muy endeudada y apenas cubre sus intereses",
+      "Sí, porque una deuda alta muestra que otros bancos ya confiaron en la empresa",
       "Sí, porque cubre sus intereses más de una vez",
       "No importa: los bancos solo miran las ventas"
     ],
@@ -43,7 +43,7 @@
     "pregunta": "Las ventas crecieron 30% y el costo de ventas creció 45%. ¿Qué le pasó al margen bruto?",
     "opciones": [
       "Bajó, porque el costo creció más que las ventas",
-      "Subió, porque las ventas crecieron",
+      "Subió, porque las ventas crecieron un 30% en el año",
       "No cambió",
       "No se puede saber nada"
     ],
@@ -58,7 +58,7 @@
       "La empresa B usa más deuda: su patrimonio es menor respecto de sus activos",
       "La empresa B vende más caro",
       "La empresa B no paga impuestos",
-      "La empresa B tiene menos activos fijos"
+      "La empresa B tiene menos activos fijos y por eso deprecia menos cada año"
     ],
     "correcta": 0,
     "explicacion": "Con el mismo rendimiento de los activos, la que se financia más con deuda muestra mayor rentabilidad para los dueños (y más riesgo).",
@@ -69,7 +69,7 @@
     "pregunta": "Los días de pago a proveedores bajaron de 45 a 20, y lo demás no cambió. ¿Qué pasa con el ciclo de caja?",
     "opciones": [
       "Se alarga 25 días: la empresa paga antes y necesita más capital de trabajo",
-      "Se acorta 25 días",
+      "Se acorta 25 días, porque la empresa queda debiendo menos a sus proveedores",
       "No cambia",
       "Mejora la liquidez"
     ],

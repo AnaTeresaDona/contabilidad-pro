@@ -5,7 +5,7 @@
     "opciones": [
       "Registrar una provisión de $2.000.000 contra un gasto",
       "Solo mencionarlo en las notas",
-      "No hacer nada hasta que haya sentencia",
+      "No hacer nada hasta que haya una sentencia definitiva del tribunal",
       "Registrarlo como un activo"
     ],
     "correcta": 0,
@@ -17,7 +17,7 @@
     "pregunta": "Un proveedor amenazó con demandar, pero los abogados dicen que es poco probable que prospere. ¿Qué haces?",
     "opciones": [
       "No registrar provisión; revelarlo en notas como pasivo contingente",
-      "Registrar una provisión por el monto amenazado",
+      "Registrar una provisión por todo el monto con que amenazó el proveedor",
       "Registrar un gasto y un pasivo por la mitad",
       "Pagarle al proveedor para evitar el juicio"
     ],
@@ -32,7 +32,7 @@
       "Sí hay gasto: la depreciación del mes, aunque no salga dinero",
       "Tiene razón: sin pago no hay gasto",
       "El gasto se registra solo cuando se vende el horno",
-      "El horno es un gasto completo en el mes que se compró"
+      "El horno fue un gasto completo en el mes en que se compró, no después"
     ],
     "correcta": 0,
     "explicacion": "El horno se desgasta con el uso. Ese consumo es un gasto del período, aunque el dinero haya salido antes.",
@@ -50,10 +50,10 @@
     "id": "n4a-s05",
     "pregunta": "El 31 de diciembre, la empresa debe los sueldos de diciembre, que se pagan el 5 de enero. ¿En qué año es el gasto?",
     "opciones": [
-      "En diciembre (el año que termina), con un pasivo por remuneraciones por pagar",
+      "En diciembre, el año que termina, con un pasivo por remuneraciones por pagar",
       "En enero, cuando se pagan",
       "Mitad en cada año",
-      "No es gasto: es un préstamo de los trabajadores"
+      "No es gasto: es un préstamo de los trabajadores que se devuelve el 5 de enero"
     ],
     "correcta": 0,
     "explicacion": "Por la base de acumulación, el gasto corresponde al período en que se trabajó.",

@@ -18,8 +18,8 @@
     "opciones": [
       "No: sería usar información privilegiada",
       "Sí, porque son sus acciones",
-      "Sí, si vende menos del 10%",
-      "Sí, si avisa después a la CMF"
+      "Sí, siempre que venda menos del 10% de sus acciones",
+      "Sí, si después le avisa a la CMF"
     ],
     "correcta": 0,
     "explicacion": "Quien tiene información privilegiada debe abstenerse de operar con esos valores hasta que la información sea pública.",
@@ -45,7 +45,7 @@
       "No se puede: sin unanimidad de las acciones emitidas, el mínimo es 30%",
       "Se reparte el 15%, porque ganó la mayoría",
       "No se reparte nada",
-      "Se reparte el 15% y el resto se paga en acciones"
+      "Se reparte el 15% en dinero y el resto del mínimo se paga en acciones"
     ],
     "correcta": 0,
     "explicacion": "El dividendo mínimo del 30% solo puede rebajarse con acuerdo unánime de las acciones emitidas.",
@@ -56,7 +56,7 @@
     "pregunta": "La empresa gastó $40.000.000 investigando recetas veganas. Todavía no sabe si funcionarán. Bajo NIIF plenas, ¿cómo se registra?",
     "opciones": [
       "Como gasto: la investigación nunca se capitaliza",
-      "Como activo intangible",
+      "Como activo intangible, porque puede generar ventas futuras",
       "Como inventario",
       "Como patrimonio"
     ],

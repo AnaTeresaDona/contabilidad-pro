@@ -4,7 +4,7 @@
     "pregunta": "El Banco A cobra 18% nominal anual capitalizable mensualmente y el Banco B, 19% efectivo anual. ¿Cuál es más barato?",
     "opciones": [
       "El B: la efectiva del A es (1,015)^12 − 1 = 19,56%, mayor que 19%",
-      "El A, porque 18 es menor que 19",
+      "El A, porque una tasa de 18% siempre es menor que una de 19%, sin importar cómo se capitaliza",
       "Son iguales",
       "No se pueden comparar"
     ],
@@ -16,10 +16,10 @@
     "id": "n7-s02",
     "pregunta": "Puedes depositar en UF al 2% real o en pesos al 6% nominal. Se espera una inflación de 5%. ¿Qué conviene?",
     "opciones": [
-      "En UF: 2% real con 5% de inflación equivale a cerca de 7,1% nominal, más que el 6%",
+      "En UF: 2% real con 5% de inflación es cerca de 7,1% nominal, más que el 6%",
       "En pesos, porque 6 es mayor que 2",
       "Da lo mismo",
-      "Ninguno, porque la inflación se come todo"
+      "Ninguno, porque la inflación se come todo lo que se gana con cualquiera de los dos depósitos"
     ],
     "correcta": 0,
     "explicacion": "(1,02 × 1,05) − 1 = 7,1%. El depósito en pesos al 6% deja apenas 1% real.",
@@ -30,7 +30,7 @@
     "pregunta": "La empresa tiene un crédito en UF y este año la inflación fue alta. ¿Qué pasa con la cuota en pesos?",
     "opciones": [
       "Sube, porque la UF se reajusta con el IPC",
-      "Baja, porque la UF pierde valor",
+      "Baja, porque la UF pierde valor cuando hay inflación",
       "No cambia nunca",
       "Desaparece la deuda"
     ],
@@ -56,7 +56,7 @@
     "pregunta": "Vas a descontar un pagaré. A la misma tasa, ¿qué te conviene que aplique el banco?",
     "opciones": [
       "El descuento racional: te descuentan menos y recibes más",
-      "El descuento comercial: te descuentan menos",
+      "El descuento comercial: te descuentan menos y recibes más",
       "Da lo mismo",
       "Ninguno: el banco no puede descontar pagarés"
     ],
@@ -68,9 +68,9 @@
     "id": "n7-s06",
     "pregunta": "La Tía Rosa pagó las primeras 3 cuotas de su crédito y ve que la deuda casi no bajó. ¿Por qué?",
     "opciones": [
-      "Al principio la mayor parte de la cuota es interés, porque el saldo todavía es alto",
+      "Al principio la mayor parte de la cuota es interés, porque el saldo aún es alto",
       "El banco se equivocó",
-      "Las primeras cuotas no pagan intereses",
+      "Las primeras cuotas no pagan intereses, solo seguros y comisiones del crédito",
       "La cuota baja cada mes"
     ],
     "correcta": 0,
@@ -82,7 +82,7 @@
     "pregunta": "Este mes sobró caja y la empresa abona capital extra al crédito. ¿Qué baja?",
     "opciones": [
       "Los intereses futuros, porque se calculan sobre un saldo menor",
-      "Nada: los intereses ya estaban fijos",
+      "Nada: los intereses ya estaban fijos desde que se firmó el crédito",
       "Solo la comisión",
       "La tasa de interés"
     ],
@@ -94,9 +94,9 @@
     "id": "n7-s08",
     "pregunta": "Un proveedor ofrece pagar $300.000 en 3 cuotas «sin interés» o $270.000 al contado. ¿Qué es correcto?",
     "opciones": [
-      "Las cuotas sí tienen un costo: se pierde el descuento de $30.000. Si hay caja, conviene el contado",
+      "Las cuotas sí tienen costo: se pierde el descuento de $30.000. Si hay caja, conviene el contado",
       "Las cuotas son gratis, así que siempre convienen",
-      "El contado es más caro porque se paga todo de una vez",
+      "El contado es más caro porque se paga todo de una vez y la empresa pierde liquidez ese mes",
       "Es lo mismo"
     ],
     "correcta": 0,

@@ -3,8 +3,8 @@
     "id": "n6-q01",
     "pregunta": "¿Qué es el análisis vertical?",
     "opciones": [
-      "Comparar cada partida con un total del mismo período, por ejemplo cada gasto como % de las ventas",
-      "Comparar la misma partida entre distintos años",
+      "Comparar cada partida con un total del mismo período, por ejemplo cada gasto como % de ventas",
+      "Comparar la misma partida entre distintos años para ver cuánto creció o disminuyó en el tiempo",
       "Revisar los asientos de arriba hacia abajo",
       "Calcular solo la utilidad"
     ],
@@ -17,7 +17,7 @@
     "pregunta": "¿Qué es el análisis horizontal?",
     "opciones": [
       "Comparar la misma partida entre dos o más períodos (variación absoluta y %)",
-      "Comparar cada partida con el total del mismo año",
+      "Comparar cada partida con el total del mismo año, como un porcentaje de ese total o de las ventas",
       "Comparar la empresa con la competencia",
       "Leer los estados de izquierda a derecha"
     ],
@@ -29,8 +29,8 @@
     "id": "n6-q03",
     "pregunta": "Una razón corriente de 0,8 significa que…",
     "opciones": [
-      "Por cada $1 de deuda de corto plazo, la empresa tiene solo $0,80 en activos de corto plazo",
-      "La empresa gana 80 centavos por cada peso vendido",
+      "Por cada $1 de deuda de corto plazo, la empresa tiene solo $0,80 en activos corrientes",
+      "La empresa gana 80 centavos por cada peso que vende, después de pagar costos y gastos",
       "La empresa tiene 80% de deuda",
       "La empresa cobra en 0,8 días"
     ],
@@ -42,9 +42,9 @@
     "id": "n6-q04",
     "pregunta": "¿Por qué la prueba ácida excluye el inventario?",
     "opciones": [
-      "Porque es el activo corriente que más tarda en convertirse en dinero y puede perder valor",
+      "Porque es el activo corriente que más tarda en volverse dinero y puede perder valor",
       "Porque el inventario no es un activo",
-      "Porque el inventario se paga con IVA",
+      "Porque el inventario se paga con IVA y ese IVA ya se recuperó como crédito fiscal en el F29",
       "Porque el inventario siempre es pequeño"
     ],
     "correcta": 0,
@@ -55,8 +55,8 @@
     "id": "n6-q05",
     "pregunta": "¿Qué mide el ROE?",
     "opciones": [
-      "La rentabilidad del patrimonio: cuánto gana la empresa por cada peso aportado por los dueños",
-      "La rentabilidad de todos los activos",
+      "La rentabilidad del patrimonio: lo que gana la empresa por cada peso de los dueños",
+      "La rentabilidad de todos los activos de la empresa, sin importar cómo se financiaron",
       "El margen de cada venta",
       "La liquidez de la empresa"
     ],
@@ -69,7 +69,7 @@
     "pregunta": "Si el ROE es mucho mayor que el ROA, ¿qué suele indicar?",
     "opciones": [
       "Que la empresa usa bastante deuda (apalancamiento) para financiar sus activos",
-      "Que la empresa no tiene deudas",
+      "Que la empresa no tiene deudas y financia todos sus activos solo con el aporte de los dueños",
       "Que la empresa tiene pérdidas",
       "Que hay un error de cálculo"
     ],
@@ -82,7 +82,7 @@
     "pregunta": "¿Qué mide la cobertura de intereses?",
     "opciones": [
       "Cuántas veces el resultado operacional alcanza para pagar los intereses",
-      "Cuánto se paga de intereses al mes",
+      "Cuánto paga la empresa de intereses al mes por todos sus préstamos y líneas de crédito",
       "El porcentaje de deuda sobre el patrimonio",
       "La tasa de interés del banco"
     ],
@@ -94,9 +94,9 @@
     "id": "n6-q08",
     "pregunta": "Los días de cobro subieron de 30 a 75. ¿Qué significa?",
     "opciones": [
-      "Los clientes están pagando mucho más lento y hay más dinero atrapado en cuentas por cobrar",
+      "Los clientes pagan mucho más lento y hay más dinero atrapado en cuentas por cobrar",
       "Las ventas bajaron a la mitad",
-      "La empresa paga más rápido a sus proveedores",
+      "La empresa paga más rápido a sus proveedores y por eso tiene menos dinero disponible cada mes",
       "Mejoró la liquidez"
     ],
     "correcta": 0,
@@ -108,7 +108,7 @@
     "pregunta": "¿Cómo se calcula el ciclo de conversión de caja?",
     "opciones": [
       "Días de inventario + días de cobro − días de pago",
-      "Días de cobro − días de inventario",
+      "Días de cobro − días de inventario − días de pago",
       "Ventas ÷ caja",
       "Días de pago + días de cobro"
     ],
@@ -121,7 +121,7 @@
     "pregunta": "¿Cuáles son las tres actividades del estado de flujos de efectivo?",
     "opciones": [
       "De operación, de inversión y de financiamiento",
-      "Corriente, no corriente y patrimonio",
+      "Corriente, no corriente y patrimonio de la empresa",
       "Ventas, costos y gastos",
       "Debe, haber y saldo"
     ],
@@ -135,7 +135,7 @@
     "opciones": [
       "Porque es un gasto que redujo la utilidad pero no fue una salida de dinero",
       "Porque es un ingreso",
-      "Porque se paga en abril",
+      "Porque se paga en abril, junto con el impuesto a la renta del año anterior",
       "Porque aumenta el activo fijo"
     ],
     "correcta": 0,
@@ -149,7 +149,7 @@
       "Se resta, porque son ventas que todavía no se cobran",
       "Se suma, porque son más ventas",
       "No afecta el flujo",
-      "Se suma, porque es un activo"
+      "Se suma, porque es un activo que la empresa podrá cobrar después"
     ],
     "correcta": 0,
     "explicacion": "La utilidad incluye esas ventas, pero el dinero aún no entra. Por eso el aumento se resta.",
@@ -159,8 +159,8 @@
     "id": "n6-q13",
     "pregunta": "¿Puede una empresa con utilidad quedarse sin caja?",
     "opciones": [
-      "Sí: si cobra lento, acumula inventario o invierte mucho, la utilidad no se transforma en dinero",
-      "No: la utilidad siempre es igual a la caja",
+      "Sí: si cobra lento, acumula inventario o invierte mucho, la utilidad no llega a la caja",
+      "No: la utilidad siempre es igual a la caja, porque los dos se calculan con las mismas cuentas",
       "Solo si tiene pérdidas",
       "Solo si no paga impuestos"
     ],
@@ -174,7 +174,7 @@
     "opciones": [
       "Cuántos pesos de venta genera cada peso invertido en activos",
       "Cuánto se deprecian los activos",
-      "Cuántos activos se compraron en el año",
+      "Cuántos activos nuevos se compraron en el año para reemplazar a los antiguos",
       "La utilidad por cada activo"
     ],
     "correcta": 0,
@@ -187,7 +187,7 @@
     "opciones": [
       "En los gastos de administración y ventas, los intereses o los impuestos",
       "En el costo de ventas",
-      "En las ventas al contado",
+      "En las ventas al contado y en los descuentos que se dieron a los clientes del mes",
       "En el inventario inicial"
     ],
     "correcta": 0,
@@ -199,7 +199,7 @@
     "pregunta": "¿Cómo debería financiarse el capital de trabajo permanente de una empresa en crecimiento?",
     "opciones": [
       "Con recursos de largo plazo (patrimonio o deuda de largo plazo)",
-      "Con deuda de muy corto plazo que se renueva cada mes",
+      "Con deuda de muy corto plazo que se renueva cada mes con el banco",
       "Atrasando el pago de impuestos",
       "No necesita financiamiento"
     ],
@@ -212,7 +212,7 @@
     "pregunta": "Razón corriente 1,5 y prueba ácida 0,6. ¿Qué concluyes?",
     "opciones": [
       "La liquidez depende mucho del inventario",
-      "La empresa tiene demasiada caja",
+      "La empresa tiene demasiada caja sin invertir",
       "No tiene inventario",
       "No tiene deudas"
     ],
@@ -251,8 +251,8 @@
     "pregunta": "¿Qué va en el flujo de actividades de inversión?",
     "opciones": [
       "La compra de una maquinaria",
-      "El pago de sueldos",
-      "Un préstamo recibido",
+      "El pago de sueldos del mes",
+      "Un préstamo recibido del banco",
       "Las ventas al contado"
     ],
     "correcta": 0,
@@ -265,7 +265,7 @@
     "opciones": [
       "Préstamos recibidos y dividendos pagados",
       "Compras de mercaderías",
-      "Cobros a clientes",
+      "Cobros a clientes y pagos a proveedores",
       "Compra de terrenos"
     ],
     "correcta": 0,
@@ -277,9 +277,9 @@
     "pregunta": "Si el inventario rota 6 veces al año, ¿cuántos días dura en promedio?",
     "opciones": [
       "Unos 61 días",
-      "6 días",
+      "Unos 6 días",
       "365 días",
-      "30 días"
+      "Unos 30 días"
     ],
     "correcta": 0,
     "explicacion": "365 ÷ 6 ≈ 61 días.",
