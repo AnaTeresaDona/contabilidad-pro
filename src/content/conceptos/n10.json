@@ -1,0 +1,182 @@
+[
+  {
+    "id": "c10-01",
+    "pregunta": "¿Qué rige el Código de Comercio y qué se aplica si no resuelve un caso?",
+    "completa": "Las obligaciones de comerciantes y actos de comercio; en su silencio, el Código Civil",
+    "incompletas": [
+      { "texto": "Las obligaciones de los comerciantes en sus operaciones y los actos de comercio", "falta": "Falta qué se aplica cuando no resuelve: el Código Civil." },
+      { "texto": "Lo que no resuelve se rige por el Código Civil, que es la ley común", "falta": "Falta qué materias rige el Código de Comercio." }
+    ],
+    "incorrectas": [
+      "Solo las sociedades anónimas; en su silencio decide la Comisión para el Mercado Financiero",
+      "Todos los contratos del país, sin excepción; el Código Civil ya no se aplica"
+    ],
+    "explicacion": "La costumbre mercantil también suple el silencio de la ley comercial.",
+    "fuente": "Código de Comercio, arts. 1, 2 y 4"
+  },
+  {
+    "id": "c10-02",
+    "pregunta": "¿Qué hace que alguien sea comerciante?",
+    "completa": "Tener capacidad para contratar y hacer del comercio su profesión habitual",
+    "incompletas": [
+      { "texto": "Hacer del comercio su profesión habitual, en forma reiterada en el tiempo", "falta": "También debe tener capacidad para contratar." },
+      { "texto": "Tener capacidad legal para celebrar contratos comerciales", "falta": "Falta la habitualidad: hacer del comercio su profesión." }
+    ],
+    "incorrectas": [
+      "Haber hecho alguna vez una venta, aunque sea una sola y sin ánimo de repetirla",
+      "Tener inicio de actividades en el SII y una cuenta corriente bancaria"
+    ],
+    "explicacion": "La calidad de comerciante no depende de un trámite, sino de la habitualidad.",
+    "fuente": "Código de Comercio, art. 7"
+  },
+  {
+    "id": "c10-03",
+    "pregunta": "¿Qué es un acto mixto?",
+    "completa": "Uno comercial para una parte y civil para la otra, como la venta de una tienda a un consumidor",
+    "incompletas": [
+      { "texto": "Un acto que es comercial para una de las partes y civil para la otra", "falta": "Falta un ejemplo que lo muestre." },
+      { "texto": "La compra de un refrigerador que hace una familia en una tienda", "falta": "Es un ejemplo; falta explicar por qué es mixto." }
+    ],
+    "incorrectas": [
+      "Un contrato que combina una compraventa con un arriendo y que se firma en dos partes, ante notario",
+      "Un acto que se paga en parte al contado y en parte a crédito"
+    ],
+    "explicacion": "A cada parte se le aplica la ley de su lado del acto.",
+    "fuente": "Código de Comercio, art. 3; doctrina"
+  },
+  {
+    "id": "c10-04",
+    "pregunta": "¿En qué se diferencian la sociedad colectiva y la limitada?",
+    "completa": "En la colectiva se responde solidaria e ilimitadamente; en la limitada, hasta el aporte",
+    "incompletas": [
+      { "texto": "En la colectiva los socios responden con todo su patrimonio personal", "falta": "Falta cómo responden en la limitada." },
+      { "texto": "En la limitada cada socio responde solo hasta el monto de su aporte", "falta": "Falta cómo responden en la colectiva." }
+    ],
+    "incorrectas": [
+      "La colectiva es para empresas grandes con acciones y la limitada, para empresas de un solo dueño",
+      "Son iguales en responsabilidad; solo cambia el nombre de la razón social"
+    ],
+    "explicacion": "Por eso la limitada protege los bienes personales de los socios.",
+    "fuente": "Código de Comercio, art. 370; Ley 3.918"
+  },
+  {
+    "id": "c10-05",
+    "pregunta": "¿Qué caracteriza a la SpA?",
+    "completa": "Puede tener un solo accionista, estatutos flexibles y responsabilidad hasta el aporte",
+    "incompletas": [
+      { "texto": "Puede constituirse con un solo accionista y sumar otros vendiendo acciones", "falta": "Faltan la flexibilidad de los estatutos y la responsabilidad limitada." },
+      { "texto": "Sus accionistas responden solo hasta el monto de lo que aportaron", "falta": "Falta que puede tener un solo accionista y estatutos flexibles." }
+    ],
+    "incorrectas": [
+      "Debe tener al menos 50 accionistas y la fiscaliza siempre la Comisión para el Mercado Financiero",
+      "Es una sociedad colectiva con otro nombre, creada solo para el comercio exterior"
+    ],
+    "explicacion": "La SpA está en el Código de Comercio desde 2007.",
+    "fuente": "Código de Comercio, arts. 424 y siguientes"
+  },
+  {
+    "id": "c10-06",
+    "pregunta": "¿En qué se diferencian la letra de cambio y el pagaré?",
+    "completa": "La letra ordena a un librado pagar a un beneficiario; en el pagaré el suscriptor promete pagar",
+    "incompletas": [
+      { "texto": "La letra de cambio es una orden de pago que el librador da al librado", "falta": "Falta qué es el pagaré." },
+      { "texto": "El pagaré es una promesa del propio suscriptor de pagar una suma determinada", "falta": "Falta qué es la letra de cambio." }
+    ],
+    "incorrectas": [
+      "La letra de cambio solo la pueden emitir los bancos y el pagaré, cualquier persona natural o empresa",
+      "El pagaré no se puede endosar y la letra sí"
+    ],
+    "explicacion": "Ambos se transfieren por endoso y se rigen por la Ley 18.092.",
+    "fuente": "Ley 18.092, arts. 1 y 102"
+  },
+  {
+    "id": "c10-07",
+    "pregunta": "¿Qué hacer si un pagaré no se paga al vencimiento?",
+    "completa": "Protestarlo ante notario y demandar ejecutivamente antes de un año desde el vencimiento",
+    "incompletas": [
+      { "texto": "Hacer que un notario levante el protesto por falta de pago del documento", "falta": "Falta la demanda y el plazo de un año." },
+      { "texto": "Demandar al deudor antes de que pase un año desde el vencimiento", "falta": "Falta el protesto." }
+    ],
+    "incorrectas": [
+      "Esperar cinco años, que es lo que demoran en prescribir todas las deudas comerciales",
+      "Pedirle al SII que lo cobre junto con los impuestos del deudor"
+    ],
+    "explicacion": "Pasado un año, las acciones del pagaré prescriben.",
+    "fuente": "Ley 18.092, art. 98"
+  },
+  {
+    "id": "c10-08",
+    "pregunta": "¿Qué procedimientos establece la Ley 20.720?",
+    "completa": "Reorganización para seguir funcionando y liquidación para vender bienes y pagar a acreedores",
+    "incompletas": [
+      { "texto": "La liquidación, en que se venden los bienes del deudor para pagar a los acreedores", "falta": "Falta la reorganización." },
+      { "texto": "La reorganización, en que la empresa negocia con sus acreedores para seguir operando", "falta": "Falta la liquidación." }
+    ],
+    "incorrectas": [
+      "La constitución de sociedades por internet y su inscripción en el registro de comercio",
+      "El cobro del IVA atrasado y las multas que aplica el Servicio de Impuestos Internos"
+    ],
+    "explicacion": "La Ley 21.563 de 2023 agregó procedimientos simplificados para micro y pequeñas empresas.",
+    "fuente": "Ley 20.720; Ley 21.563"
+  },
+  {
+    "id": "c10-09",
+    "pregunta": "¿Qué principios limitan la potestad tributaria en la Constitución?",
+    "completa": "Legalidad, igualdad, no confiscatoriedad y no afectación de los tributos",
+    "incompletas": [
+      { "texto": "La legalidad: solo por ley se pueden crear, modificar o suprimir tributos", "falta": "Faltan igualdad, no confiscatoriedad y no afectación." },
+      { "texto": "La igualdad: los tributos deben repartirse en forma igual y proporcional", "falta": "Faltan legalidad, no confiscatoriedad y no afectación." }
+    ],
+    "incorrectas": [
+      "Ninguno: el SII puede crear impuestos por circular cuando necesite recaudar más dinero",
+      "Solo la libertad de comercio, que impide cobrar impuestos a las empresas"
+    ],
+    "explicacion": "Están en el artículo 19 N° 20 y en los artículos 63 y 65 de la Constitución.",
+    "fuente": "Constitución Política, arts. 19 N° 20, 63 y 65"
+  },
+  {
+    "id": "c10-10",
+    "pregunta": "¿Cuánto tiempo tiene el SII para revisar un impuesto?",
+    "completa": "3 años desde el vencimiento del plazo de pago; 6 si no se declaró o fue maliciosamente falsa",
+    "incompletas": [
+      { "texto": "Por regla general, 3 años contados desde el vencimiento del plazo legal de pago", "falta": "Falta el plazo de 6 años." },
+      { "texto": "Hasta 6 años cuando el impuesto debía declararse y no se declaró", "falta": "Falta la regla general de 3 años." }
+    ],
+    "incorrectas": [
+      "Un año desde la declaración, igual que el plazo de prescripción de un pagaré",
+      "No tiene plazo: puede revisar cualquier año, sin importar cuándo se declaró el impuesto"
+    ],
+    "explicacion": "El plazo se cuenta desde que venció el plazo legal para pagar.",
+    "fuente": "Código Tributario, art. 200"
+  },
+  {
+    "id": "c10-11",
+    "pregunta": "¿Cómo se calcula el IVA a pagar del mes?",
+    "completa": "Débito fiscal menos crédito fiscal de facturas del giro, menos el remanente anterior",
+    "incompletas": [
+      { "texto": "Restando al IVA de las ventas el IVA de las compras con factura", "falta": "Falta descontar el remanente del mes anterior." },
+      { "texto": "Si el crédito supera al débito, la diferencia queda como remanente", "falta": "Falta cómo se calcula el IVA a pagar." }
+    ],
+    "incorrectas": [
+      "Aplicando el 19% sobre todas las ventas, sin descontar nada de lo que se compró en el mes",
+      "Restando al IVA de las ventas el IVA de todas las compras, con boleta o con factura"
+    ],
+    "explicacion": "Se declara y paga en el Formulario 29.",
+    "fuente": "DL 825, arts. 20, 23 y 26"
+  },
+  {
+    "id": "c10-12",
+    "pregunta": "¿Qué grava cada categoría de la Ley de la Renta?",
+    "completa": "Primera: rentas del capital y empresas. Segunda: rentas del trabajo dependiente e independiente",
+    "incompletas": [
+      { "texto": "La primera categoría grava las rentas de las empresas y del capital", "falta": "Falta qué grava la segunda categoría." },
+      { "texto": "La segunda categoría grava sueldos y honorarios, es decir, las rentas del trabajo", "falta": "Falta qué grava la primera categoría." }
+    ],
+    "incorrectas": [
+      "Primera: las ventas de bienes. Segunda: los servicios",
+      "Primera: personas con altos ingresos. Segunda: personas con ingresos bajos o medios del país"
+    ],
+    "explicacion": "Además, el global complementario suma todas las rentas de las personas residentes.",
+    "fuente": "Ley sobre Impuesto a la Renta, arts. 20 y 42"
+  }
+]

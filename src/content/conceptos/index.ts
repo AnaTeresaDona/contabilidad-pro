@@ -8,10 +8,11 @@ import n6 from './n6.json';
 import n7 from './n7.json';
 import n8 from './n8.json';
 import n9 from './n9.json';
+import n10 from './n10.json';
 import type { PreguntaConcepto } from '../../engine/conceptos';
 
 /**
  * Preguntas de repaso de conceptos por nivel. Cada una trae la respuesta completa,
  * dos correctas pero incompletas y dos incorrectas.
  */
-export const CONCEPTOS: Record<string, PreguntaConcepto[]> = { n1, n2, n3, n4a, n4b, n5, n6, n7, n8, n9 };
+export const CONCEPTOS: Record<string, PreguntaConcepto[]> = { n1, n2, n3, n4a, n4b, n5, n6, n7, n8, n9, n10 };

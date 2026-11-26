@@ -1,0 +1,110 @@
+[
+  {
+    "id": "codigo-comercio",
+    "titulo": "El Código de Comercio y sus fuentes",
+    "puntos": [
+      "El Código de Comercio chileno se promulgó en 1865 y rige desde 1867. Regula las obligaciones de los comerciantes en sus operaciones mercantiles y las que nacen de actos de comercio, aunque los haga alguien que no es comerciante.",
+      "Es una ley especial: lo que no resuelve se rige por el Código Civil, que es la ley común.",
+      "La costumbre mercantil también es fuente: suple el silencio de la ley cuando los hechos son uniformes, públicos, generales y reiterados por largo tiempo en la localidad.",
+      "Hoy muchas materias comerciales están en leyes especiales: sociedades anónimas (Ley 18.046), letra de cambio y pagaré (Ley 18.092), insolvencia (Ley 20.720)."
+    ],
+    "ejemplo": "Si el Código de Comercio no dice cuándo vence una obligación de la ferretería, se aplica el Código Civil.",
+    "fuente": "Código de Comercio, arts. 1, 2, 4 y 6"
+  },
+  {
+    "id": "actos-comercio",
+    "titulo": "Actos de comercio y comerciantes",
+    "puntos": [
+      "El artículo 3 del Código de Comercio enumera los actos de comercio: comprar cosas muebles para revenderlas, operaciones de banco, de cambio y de corretaje, empresas de fábricas, almacenes, tiendas y transporte, seguros, y las operaciones sobre letras de cambio, pagarés y cheques, entre otros.",
+      "Comerciante es quien, teniendo capacidad para contratar, hace del comercio su profesión habitual.",
+      "Un acto es mixto cuando es comercial para una parte y civil para la otra, como la venta de una tienda a un consumidor. A cada parte se le aplica la ley que corresponde a su lado del acto.",
+      "Son civiles, por ejemplo, la compraventa de inmuebles, la venta que hace un agricultor de su propia cosecha y los servicios de profesionales liberales."
+    ],
+    "ejemplo": "La ferretería compra taladros para revenderlos: acto de comercio. Un vecino le compra uno para su casa: el acto es mixto.",
+    "fuente": "Código de Comercio, arts. 3 y 7"
+  },
+  {
+    "id": "sociedades",
+    "titulo": "Los tipos de sociedades y la EIRL",
+    "puntos": [
+      "Sociedad colectiva: los socios responden solidaria e ilimitadamente por las deudas sociales, con todo su patrimonio.",
+      "Sociedad de responsabilidad limitada (Ley 3.918): cada socio responde hasta el monto de su aporte; tiene como máximo 50 socios y su razón social termina con «Limitada».",
+      "Sociedad anónima (Ley 18.046): el capital se divide en acciones y la administra un directorio. Si es abierta, la fiscaliza la Comisión para el Mercado Financiero.",
+      "Sociedad por acciones o SpA (Código de Comercio, desde 2007): puede tener un solo accionista y estatutos muy flexibles; los accionistas responden hasta su aporte.",
+      "Empresa individual de responsabilidad limitada o EIRL (Ley 19.857): persona jurídica con un solo titular, persona natural. No es una sociedad."
+    ],
+    "ejemplo": "Don Lucho quiere sumar a su hija sin arriesgar su casa: le sirve una limitada o una SpA, no una colectiva.",
+    "fuente": "Ley 3.918; Ley 18.046; Código de Comercio, arts. 424 y siguientes; Ley 19.857"
+  },
+  {
+    "id": "pagare-letra",
+    "titulo": "Letra de cambio y pagaré",
+    "puntos": [
+      "La letra de cambio es una orden escrita: el librador ordena al librado pagar una suma a un beneficiario. El pagaré es una promesa: el suscriptor se obliga él mismo a pagar.",
+      "El pagaré debe decir «pagaré», contener la promesa no sujeta a condición de pagar una suma determinada, el beneficiario, el vencimiento, el lugar y la fecha de emisión y la firma del suscriptor.",
+      "Se transfieren por endoso. El endosante queda obligado a pagar si el deudor principal no paga, salvo que endose sin responsabilidad.",
+      "Si no se paga, se protesta ante notario. Las acciones para cobrarlo prescriben en un año desde el vencimiento."
+    ],
+    "ejemplo": "Un pagaré vencido el 10 de marzo de 2026 se puede demandar hasta el 10 de marzo de 2027.",
+    "fuente": "Ley 18.092, arts. 1, 17, 98 y 102 a 107"
+  },
+  {
+    "id": "insolvencia",
+    "titulo": "Insolvencia: reorganización y liquidación",
+    "puntos": [
+      "La Ley 20.720 regula qué pasa cuando una empresa o una persona no puede pagar sus deudas. Reemplazó a la antigua Ley de Quiebras en 2014.",
+      "Reorganización: la empresa deudora propone a sus acreedores un acuerdo para seguir funcionando y pagar en otras condiciones.",
+      "Liquidación: se venden los bienes del deudor para pagar a los acreedores según su preferencia. Los acreedores deben verificar sus créditos en el procedimiento.",
+      "La Ley 21.563 de 2023 modificó la Ley 20.720 y creó procedimientos simplificados para micro y pequeñas empresas. Los procedimientos los supervisa la Superintendencia de Insolvencia y Reemprendimiento."
+    ],
+    "ejemplo": "Si una constructora que le debe a la ferretería entra en liquidación, la ferretería no puede seguir su propio juicio: verifica su crédito y cobra junto a los demás.",
+    "fuente": "Ley 20.720; Ley 21.563"
+  },
+  {
+    "id": "potestad",
+    "titulo": "La potestad tributaria y la Constitución",
+    "puntos": [
+      "Legalidad: solo por ley se pueden crear, modificar o suprimir tributos. Esas leyes son de iniciativa exclusiva del Presidente de la República y empiezan su trámite en la Cámara de Diputados.",
+      "Igualdad: la Constitución asegura la igual repartición de los tributos, en proporción a las rentas o en la progresión que fije la ley.",
+      "No confiscatoriedad: la ley no puede establecer tributos manifiestamente desproporcionados o injustos. Se relaciona con el derecho de propiedad.",
+      "No afectación: lo que se recauda entra al patrimonio de la Nación y no puede tener un destino determinado, salvo excepciones."
+    ],
+    "fuente": "Constitución Política, arts. 19 N° 20 y N° 24, 63 y 65"
+  },
+  {
+    "id": "codigo-tributario",
+    "titulo": "El Código Tributario",
+    "puntos": [
+      "Regula la relación entre el Fisco y los contribuyentes: obligaciones, fiscalización del SII, procedimientos, infracciones y sanciones.",
+      "La obligación tributaria nace cuando ocurre el hecho gravado que define la ley, como vender un bien o percibir una renta.",
+      "El SII interpreta administrativamente las leyes tributarias por medio de circulares y resoluciones.",
+      "Prescripción: el SII puede revisar, liquidar y girar impuestos dentro de 3 años desde el vencimiento del plazo legal de pago. El plazo sube a 6 años si el impuesto debía declararse y no se declaró, o la declaración fue maliciosamente falsa."
+    ],
+    "ejemplo": "Renta del año tributario 2026, que vencía el 30 de abril de 2026: el SII puede revisarla hasta 2029, o hasta 2032 si no se declaró.",
+    "fuente": "Código Tributario, arts. 1, 6 y 200"
+  },
+  {
+    "id": "iva",
+    "titulo": "El IVA",
+    "puntos": [
+      "El Impuesto al Valor Agregado (DL 825) grava las ventas de bienes que hace un vendedor habitual y ciertos servicios. La tasa es 19%.",
+      "Es un impuesto indirecto: lo paga el consumidor final en el precio, y la empresa lo traslada al Fisco.",
+      "Débito fiscal: IVA de las ventas. Crédito fiscal: IVA de las compras del giro respaldadas con factura. IVA a pagar = débito − crédito − remanente del mes anterior.",
+      "Se declara y paga cada mes en el Formulario 29. Si el crédito es mayor que el débito, la diferencia queda como remanente para el mes siguiente."
+    ],
+    "ejemplo": "Ventas netas $10.000.000 → débito $1.900.000. Compras netas con factura $6.000.000 → crédito $1.140.000. IVA a pagar: $760.000.",
+    "fuente": "DL 825, arts. 2, 8, 14, 20, 23 y 26"
+  },
+  {
+    "id": "renta",
+    "titulo": "La Ley sobre Impuesto a la Renta",
+    "puntos": [
+      "El impuesto a la renta es directo: grava a quien obtiene la renta.",
+      "Primera categoría: rentas del capital y de las empresas (comercio, industria, intereses, arriendos). La pagan las empresas sobre su renta líquida imponible.",
+      "Segunda categoría: rentas del trabajo. Los sueldos de trabajadores dependientes pagan el impuesto único, que retiene el empleador cada mes. Los honorarios de independientes llevan una retención y se declaran en la renta anual.",
+      "Global complementario: impuesto anual y progresivo de las personas residentes, que suma todas sus rentas (retiros, dividendos, honorarios). El impuesto adicional grava a quienes no residen en Chile."
+    ],
+    "ejemplo": "El sueldo de la vendedora paga impuesto único; los retiros de Don Lucho como dueño van a su global complementario.",
+    "fuente": "Ley sobre Impuesto a la Renta (DL 824), arts. 14, 20, 42, 43, 52 y 58"
+  }
+]

@@ -99,7 +99,15 @@
 - Repaso de conceptos (🧠 en el mapa): 10 preguntas por nivel (100 en total), cada una con la respuesta completa, dos correctas pero incompletas y dos incorrectas. Sesiones de 10 por nivel o 15 mezcladas; resultado con % de buenas, malas (y cuántas incompletas) y sin responder; refuerzo de las malas; se guarda la última y la mejor sesión por nivel.
 - Largos balanceados: la respuesta completa ya no es siempre la más larga (lo es en 22 de 100 y nunca supera en más de 10% a la alternativa más larga). Un test lo vigila.
 
+## Fase 14 — Hecha (Nivel 10: Legislación Comercial y Tributaria)
+Ramo aparte basado en los temas del curso Legislación Comercial y Tributaria (contenido propio, sin copiar el material del curso).
+- 9 apuntes: Código de Comercio, actos de comercio, sociedades y EIRL, letra de cambio y pagaré (Ley 18.092), insolvencia (Ley 20.720 y 21.563), potestad tributaria, Código Tributario, IVA y Ley de la Renta.
+- Ejercicios: clasificar actos (comercial, civil o mixto), tipos de sociedad e impuestos; ordenar el camino de un pagaré impago y la jerarquía de normas tributarias; calcular IVA del mes, reparto de utilidades, pagaré y prescripción tributaria.
+- Jefe: la fiscalizadora del SII (IVA, prescripción, pagaré impago y cliente en liquidación).
+- 12 preguntas de repaso de conceptos y el logro «En regla».
+
 ## Siguientes ideas
+- Emparejar el largo de las alternativas en las preguntas de todos los niveles (hoy la correcta suele ser la más larga).
 - Hacer que funcione sin internet (aplicación web instalable).
 - Revisión del contenido normativo por un contador.
 

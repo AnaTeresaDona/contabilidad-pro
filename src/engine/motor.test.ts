@@ -47,6 +47,8 @@ import {
 import { ordenBalanceConCuentas, ordenEERR, ordenSeccionesBG, validarOrden } from './ordenar';
 import { calculoMPM, calculoReexpresionNic1, calculoSubtotalesNiif18, generarTransicionNiif18, ordenEstadoNiif18, subtotales } from './niif18';
 import { categoriasNiif18, flujosNic7 } from '../content/nivel9';
+import { actosDeComercio, queImpuesto, tiposDeSociedad } from '../content/nivel10';
+import { calculoIVA, calculoPagare, calculoPrescripcion, calculoRepartoUtilidades, generarRevisionLegal, ivaDelMes, ordenJerarquiaTributaria, ordenPagareImpago } from './legislacion';
 import { armarSesion, resultadoSesion } from './conceptos';
 import { CONCEPTOS } from '../content/conceptos';
 import { NIVELES } from '../content';
@@ -935,6 +937,54 @@ describe('De la NIC 1 a la NIIF 18 (Nivel 9)', () => {
       const o = ordenEstadoNiif18(crearRng(s));
       expect(validarOrden(o, o.items.map((i) => i.id)).correcto).toBe(true);
     }
+  });
+});
+
+describe('Legislación Comercial y Tributaria (Nivel 10)', () => {
+  it('los cálculos se validan con sus propias respuestas', () => {
+    for (const gen of [calculoIVA, calculoPagare, calculoPrescripcion, calculoRepartoUtilidades])
+      for (let s = 1; s <= 60; s++) {
+        const ej = gen(crearRng(s));
+        const resp = Object.fromEntries(ej.preguntas.map((p) => [p.id, p.valor]));
+        expect(validarCalculo(ej, resp).correcto, `${ej.titulo} ${s}`).toBe(true);
+      }
+  });
+
+  it('el reparto de utilidades suma la utilidad completa y el IVA a pagar es positivo', () => {
+    for (let s = 1; s <= 60; s++) {
+      const ej = calculoRepartoUtilidades(crearRng(s));
+      const v = Object.fromEntries(ej.preguntas.map((p) => [p.id, p.valor]));
+      const utilidad = Number(ej.datos.at(-1)!.valor.replace(/\D/g, ''));
+      expect(v.u0 + v.u1 + v.u2).toBe(utilidad);
+      const j = CONTENIDO.n10.generarJefe(crearRng(s));
+      if (j.tipo !== 'decision') throw new Error('tipo inesperado');
+      const d = j.datos as ReturnType<typeof generarRevisionLegal>;
+      expect(ivaDelMes(d.mes).aPagar).toBeGreaterThan(0);
+      const r = Object.fromEntries(d.calculo.preguntas.map((p) => [p.id, p.valor]));
+      expect(validarCalculo(d.calculo, r).correcto).toBe(true);
+      expect(r.pres).toBe(d.at + 3);
+    }
+  });
+
+  it('el pagaré prescribe en 12 meses y la renta en 3 o 6 años', () => {
+    const p = Object.fromEntries(calculoPagare(crearRng(5)).preguntas.map((q) => [q.id, q.valor]));
+    expect(p.pres).toBe(12);
+    const r = Object.fromEntries(calculoPrescripcion(crearRng(5)).preguntas.map((q) => [q.id, q.valor]));
+    expect(r.ext - r.gen).toBe(3);
+  });
+
+  it('las clasificaciones traen todas las opciones y los órdenes se validan', () => {
+    for (let s = 1; s <= 30; s++) {
+      for (const ej of [actosDeComercio(crearRng(s)), tiposDeSociedad(crearRng(s)), queImpuesto(crearRng(s))])
+        for (const o of ej.opciones) expect(ej.items.some((i) => i.correcta === o.id)).toBe(true);
+      for (const o of [ordenPagareImpago(crearRng(s)), ordenJerarquiaTributaria(crearRng(s))])
+        expect(validarOrden(o, o.items.map((i) => i.id)).correcto).toBe(true);
+    }
+  });
+
+  it('es un ramo aparte abierto desde el inicio', () => {
+    expect(NIVELES.find((n) => n.id === 'n10')?.libre).toBe(true);
+    expect(ORDEN_NIVELES).not.toContain('n10');
   });
 });
 

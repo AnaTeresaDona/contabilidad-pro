@@ -1,0 +1,37 @@
+{
+  "actos": [
+    { "id": "a_rev", "texto": "La ferretería compra 50 taladros para revenderlos", "correcta": "comercial", "explicacion": "Comprar muebles para revenderlos es el acto de comercio típico.", "fuente": "Código de Comercio, art. 3" },
+    { "id": "a_pag", "texto": "Un comerciante firma un pagaré para pagar a su proveedor", "correcta": "comercial", "explicacion": "Las operaciones sobre pagarés son actos de comercio.", "fuente": "Código de Comercio, art. 3" },
+    { "id": "a_ban", "texto": "Un banco le otorga un crédito a la ferretería", "correcta": "comercial", "explicacion": "Las operaciones de banco son actos de comercio.", "fuente": "Código de Comercio, art. 3" },
+    { "id": "a_tra", "texto": "Una empresa de transportes lleva mercaderías de Santiago a Talca", "correcta": "comercial", "explicacion": "Las empresas de transporte son actos de comercio.", "fuente": "Código de Comercio, art. 3" },
+    { "id": "a_casa", "texto": "Una familia compra una casa para vivir en ella", "correcta": "civil", "explicacion": "La compraventa de inmuebles es civil.", "fuente": "Código de Comercio, art. 3; Código Civil" },
+    { "id": "a_agr", "texto": "Un agricultor vende la cosecha de su propio campo a un vecino para su consumo", "correcta": "civil", "explicacion": "La venta de los propios productos agrícolas es civil, y para el vecino también.", "fuente": "Código de Comercio, art. 3; doctrina" },
+    { "id": "a_med", "texto": "Una médica cobra una consulta a su paciente", "correcta": "civil", "explicacion": "Los servicios de profesionales liberales son civiles.", "fuente": "Doctrina" },
+    { "id": "a_auto", "texto": "Una persona vende el auto que usaba para ir al trabajo", "correcta": "civil", "explicacion": "No lo compró para revenderlo: es civil.", "fuente": "Código de Comercio, art. 3" },
+    { "id": "a_vec", "texto": "La ferretería le vende un taladro a un vecino para arreglar su casa", "correcta": "mixto", "explicacion": "Comercial para la ferretería, civil para el vecino.", "fuente": "Código de Comercio, art. 3; doctrina" },
+    { "id": "a_ref", "texto": "Una tienda le vende un refrigerador a una familia", "correcta": "mixto", "explicacion": "La tienda revende (comercial); la familia compra para usar (civil).", "fuente": "Código de Comercio, art. 3; doctrina" },
+    { "id": "a_tri", "texto": "Un agricultor vende su trigo a un molino que lo convertirá en harina para vender", "correcta": "mixto", "explicacion": "Civil para el agricultor, comercial para el molino.", "fuente": "Código de Comercio, art. 3; doctrina" }
+  ],
+  "sociedades": [
+    { "id": "s_col1", "texto": "Los socios responden solidaria e ilimitadamente por las deudas sociales", "correcta": "colectiva", "explicacion": "Es la característica de la sociedad colectiva.", "fuente": "Código de Comercio, art. 370" },
+    { "id": "s_col2", "texto": "Si la sociedad no paga, el acreedor puede cobrarle todo a cualquiera de los socios", "correcta": "colectiva", "explicacion": "La solidaridad permite cobrar el total a cualquier socio.", "fuente": "Código de Comercio, art. 370" },
+    { "id": "s_ltd1", "texto": "Los socios responden hasta su aporte y pueden ser como máximo 50", "correcta": "limitada", "explicacion": "Así es la sociedad de responsabilidad limitada.", "fuente": "Ley 3.918, art. 2" },
+    { "id": "s_ltd2", "texto": "Su razón social debe terminar con la palabra «Limitada»", "correcta": "limitada", "explicacion": "Si no, los socios responden como en una colectiva.", "fuente": "Ley 3.918, art. 4" },
+    { "id": "s_sa1", "texto": "Su capital se divide en acciones y la administra un directorio", "correcta": "sa", "explicacion": "Es la estructura de la sociedad anónima.", "fuente": "Ley 18.046, arts. 1 y 31" },
+    { "id": "s_sa2", "texto": "Si es abierta, la fiscaliza la Comisión para el Mercado Financiero", "correcta": "sa", "explicacion": "Las sociedades anónimas abiertas quedan bajo la CMF.", "fuente": "Ley 18.046, art. 2" },
+    { "id": "s_spa1", "texto": "Puede tener un solo accionista y estatutos muy flexibles", "correcta": "spa", "explicacion": "Es lo que distingue a la SpA.", "fuente": "Código de Comercio, art. 424" },
+    { "id": "s_spa2", "texto": "Está regulada en el Código de Comercio desde 2007 y es la favorita de las startups", "correcta": "spa", "explicacion": "La creó la Ley 20.190 en 2007.", "fuente": "Código de Comercio, arts. 424 y siguientes" },
+    { "id": "s_eirl1", "texto": "Tiene un solo titular, persona natural, y no es una sociedad", "correcta": "eirl", "explicacion": "Es la empresa individual de responsabilidad limitada.", "fuente": "Ley 19.857, art. 1" },
+    { "id": "s_eirl2", "texto": "Su nombre termina con «Empresa Individual de Responsabilidad Limitada» o «E.I.R.L.»", "correcta": "eirl", "explicacion": "Así se identifica frente a terceros.", "fuente": "Ley 19.857" }
+  ],
+  "impuestos": [
+    { "id": "i_utl", "texto": "Utilidad anual de la ferretería, que es una empresa", "correcta": "primera", "explicacion": "Las rentas de las empresas pagan primera categoría.", "fuente": "Ley sobre Impuesto a la Renta, art. 20" },
+    { "id": "i_dep", "texto": "Intereses que la empresa gana en un depósito a plazo", "correcta": "primera", "explicacion": "Las rentas de capitales mobiliarios de la empresa son primera categoría.", "fuente": "Ley sobre Impuesto a la Renta, art. 20 N° 2" },
+    { "id": "i_sue", "texto": "Sueldo mensual de la vendedora con contrato", "correcta": "unico", "explicacion": "Los sueldos pagan impuesto único de segunda categoría.", "fuente": "Ley sobre Impuesto a la Renta, arts. 42 N° 1 y 43" },
+    { "id": "i_gra", "texto": "Gratificación que recibe un trabajador dependiente", "correcta": "unico", "explicacion": "Es remuneración del trabajo dependiente.", "fuente": "Ley sobre Impuesto a la Renta, art. 42 N° 1" },
+    { "id": "i_ret", "texto": "Retiros de utilidades que hace Don Lucho como dueño", "correcta": "global", "explicacion": "Los retiros se suman a las demás rentas del dueño en su global complementario.", "fuente": "Ley sobre Impuesto a la Renta, arts. 14 y 52" },
+    { "id": "i_hon", "texto": "Honorarios anuales de un contador independiente", "correcta": "global", "explicacion": "Son de segunda categoría, pero se declaran en el global complementario anual.", "fuente": "Ley sobre Impuesto a la Renta, arts. 42 N° 2 y 52" },
+    { "id": "i_ven", "texto": "Venta de un taladro a un cliente", "correcta": "iva", "explicacion": "La venta habitual de bienes está gravada con IVA.", "fuente": "DL 825, art. 2 N° 1 y art. 8" },
+    { "id": "i_rep", "texto": "Servicio de reparación de herramientas del taller", "correcta": "iva", "explicacion": "Es un servicio de una actividad comercial o industrial: grava IVA.", "fuente": "DL 825, art. 2 N° 2 y art. 8" }
+  ]
+}
