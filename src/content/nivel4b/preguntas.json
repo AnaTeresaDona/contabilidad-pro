@@ -70,7 +70,7 @@
     "opciones": [
       "Reconoce un activo por derecho de uso y un pasivo por arrendamiento",
       "Solo como gasto mensual de arriendo",
-      "Como un activo fijo comprado al contado",
+      "Como un activo fijo comprado al contado, con su propia depreciación anual",
       "No se registra nada en el balance hasta que termina el contrato de arriendo"
     ],
     "correcta": 0,
@@ -108,7 +108,7 @@
     "pregunta": "Una diferencia entre NIIF plenas y NIIF para las PYMES: los intereses de un préstamo para construir una planta…",
     "opciones": [
       "En NIIF plenas se suman al costo de la planta; en PYMES se llevan a gasto",
-      "Siempre se llevan a gasto en ambas normas, en el período en que se devengan",
+      "Siempre se llevan a gasto en ambas normas, en el período en que ocurren",
       "Siempre se capitalizan en ambas",
       "No se registran"
     ],
@@ -136,7 +136,7 @@
       "Cuánta utilidad corresponde a cada acción ordinaria en circulación",
       "El precio de la acción en la bolsa",
       "El dividendo pagado por acción",
-      "El patrimonio total dividido por el número de accionistas registrados"
+      "El patrimonio dividido por el número de accionistas registrados"
     ],
     "correcta": 0,
     "explicacion": "Es la utilidad atribuible a los accionistas dividida por el promedio ponderado de acciones. Es obligatoria para las entidades cuyas acciones se transan públicamente.",

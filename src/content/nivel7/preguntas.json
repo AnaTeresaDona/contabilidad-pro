@@ -18,7 +18,7 @@
     "opciones": [
       "Siempre sobre el capital inicial",
       "Sobre el capital más los intereses acumulados",
-      "Solo sobre el último período",
+      "Solo sobre el saldo del último período",
       "Sobre el monto final"
     ],
     "correcta": 0,
@@ -52,7 +52,7 @@
     "opciones": [
       "Una tasa nominal, que incluye la inflación esperada",
       "Una tasa real, porque el peso chileno se reajusta solo con el IPC",
-      "Una tasa en UTM",
+      "Una tasa expresada en UTM, que se reajusta mes a mes según el IPC",
       "Ninguna tasa"
     ],
     "correcta": 0,

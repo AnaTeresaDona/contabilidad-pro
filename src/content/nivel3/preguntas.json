@@ -4,7 +4,7 @@
     "pregunta": "¿Qué muestra el Balance General (Estado de Situación Financiera)?",
     "opciones": [
       "Lo que la empresa tiene, lo que debe y lo de los dueños, a una fecha",
-      "Lo que la empresa ganó o perdió durante un período, con sus ingresos y gastos",
+      "Lo que la empresa ganó o perdió en un período, con ingresos y gastos",
       "Las entradas y salidas de dinero del mes",
       "La lista de todos los asientos del año"
     ],
@@ -121,7 +121,7 @@
     "pregunta": "Los intereses que la empresa paga por un préstamo se presentan como…",
     "opciones": [
       "Gastos financieros, después del resultado operacional",
-      "Costo de ventas, junto con las compras de mercadería",
+      "Costo de ventas, junto con las compras de mercadería del mes",
       "Gastos de administración y ventas, antes del resultado operacional",
       "Pasivo no corriente"
     ],
@@ -135,7 +135,7 @@
     "opciones": [
       "Porque se usa para descontar del IVA Débito de los meses siguientes",
       "Porque es un gasto de la empresa que se recupera al final del ejercicio",
-      "Porque es un aporte de los dueños",
+      "Porque es un aporte de los dueños que se les devolverá al final del año",
       "Porque se paga al SII en 5 años"
     ],
     "correcta": 0,
@@ -160,7 +160,7 @@
     "pregunta": "Si el Activo corriente es menor que el Pasivo corriente, ¿qué señal da?",
     "opciones": [
       "La empresa podría tener problemas para pagar sus deudas de corto plazo",
-      "La empresa es muy rentable",
+      "La empresa es muy rentable y puede repartir más dividendos a sus dueños este año",
       "La empresa no tiene deudas",
       "Hay un error contable: ambos totales siempre deben ser exactamente iguales"
     ],

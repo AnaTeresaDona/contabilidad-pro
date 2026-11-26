@@ -4,7 +4,7 @@
     "pregunta": "Un cliente demandó a la empresa por una intoxicación. Los abogados creen que es probable perder y estiman pagar $2.000.000. ¿Qué haces al cierre?",
     "opciones": [
       "Registrar una provisión de $2.000.000 contra un gasto",
-      "Solo mencionarlo en las notas",
+      "Solo mencionarlo en las notas, sin registrar nada en la contabilidad",
       "No hacer nada hasta que haya una sentencia definitiva del tribunal",
       "Registrarlo como un activo"
     ],
@@ -17,7 +17,7 @@
     "pregunta": "Un proveedor amenazó con demandar, pero los abogados dicen que es poco probable que prospere. ¿Qué haces?",
     "opciones": [
       "No registrar provisión; revelarlo en notas como pasivo contingente",
-      "Registrar una provisión por todo el monto con que amenazó el proveedor",
+      "Registrar una provisión por el total con que amenazó el proveedor",
       "Registrar un gasto y un pasivo por la mitad",
       "Pagarle al proveedor para evitar el juicio"
     ],
@@ -53,7 +53,7 @@
       "En diciembre, el año que termina, con un pasivo por remuneraciones por pagar",
       "En enero, cuando se pagan",
       "Mitad en cada año",
-      "No es gasto: es un préstamo de los trabajadores que se devuelve el 5 de enero"
+      "No es gasto: es un préstamo de los trabajadores que se devuelve en enero"
     ],
     "correcta": 0,
     "explicacion": "Por la base de acumulación, el gasto corresponde al período en que se trabajó.",

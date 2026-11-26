@@ -1059,14 +1059,18 @@ describe('trivia y situaciones', () => {
   it('el largo de las alternativas no delata la respuesta completa', () => {
     expect(preguntas.length).toBeGreaterThan(300);
     let laMasLarga = 0;
+    const posiciones = [0, 0, 0, 0];
     for (const p of preguntas) {
       const c = p.opciones[p.correcta].length;
       const otras = p.opciones.filter((_, i) => i !== p.correcta).map((t) => t.length);
       // Nunca mucho más larga que la alternativa incorrecta más larga.
       expect(c / Math.max(...otras), p.id).toBeLessThanOrEqual(1.1);
       if (c > Math.max(...otras)) laMasLarga++;
+      posiciones[otras.filter((x) => x > c).length]++;
     }
-    // Estrictamente la más larga en a lo más el 40% del banco.
+    // Estrictamente la más larga en a lo más el 40% del banco…
     expect(laMasLarga / preguntas.length).toBeLessThanOrEqual(0.4);
+    // …y ninguna posición por largo (1ª, 2ª, 3ª, 4ª) concentra más de la mitad de las respuestas.
+    for (const n of posiciones) expect(n / preguntas.length).toBeLessThanOrEqual(0.5);
   });
 });

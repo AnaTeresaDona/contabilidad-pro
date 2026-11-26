@@ -6,7 +6,7 @@
       "Informarlo de inmediato a la CMF y al mercado como hecho esencial",
       "Esperar a la próxima junta anual para contarlo",
       "Contarlo solo a los accionistas mayoritarios",
-      "Publicarlo en las notas de los estados financieros del próximo año"
+      "Publicarlo en las notas de los estados financieros del año próximo"
     ],
     "correcta": 0,
     "explicacion": "Es información que puede influir en el precio de la acción: debe divulgarse en forma veraz, suficiente y oportuna.",
@@ -19,7 +19,7 @@
       "No: sería usar información privilegiada",
       "Sí, porque son sus acciones",
       "Sí, siempre que venda menos del 10% de sus acciones",
-      "Sí, si después le avisa a la CMF"
+      "Sí, si después le avisa a la CMF dentro del mes"
     ],
     "correcta": 0,
     "explicacion": "Quien tiene información privilegiada debe abstenerse de operar con esos valores hasta que la información sea pública.",

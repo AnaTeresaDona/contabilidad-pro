@@ -6,7 +6,7 @@
       "De cada $100 vendidos, le quedan $40 para cubrir los demás gastos y ganar",
       "Ganó $4.000.000 limpios en el mes, después de pagar todos sus gastos e impuestos",
       "Tiene $4.000.000 en el banco",
-      "Debe $4.000.000 a sus proveedores por las compras del mes"
+      "Debe $4.000.000 a sus proveedores por todas las compras de mercadería que hizo en el mes"
     ],
     "correcta": 0,
     "explicacion": "El margen bruto es 40% de las ventas. Todavía falta restar arriendo, sueldos, publicidad e intereses para saber cuánto ganó realmente.",
@@ -19,7 +19,7 @@
       "Los gastos financieros (intereses) superaron la ganancia del negocio",
       "Las ventas fueron negativas por devoluciones de clientes durante el mes",
       "El IVA se restó dos veces",
-      "Es imposible: ambos resultados siempre tienen el mismo signo"
+      "Es imposible: los dos resultados siempre tienen el mismo signo, sin excepción"
     ],
     "correcta": 0,
     "explicacion": "El negocio gana, pero la deuda le cuesta más en intereses de lo que el negocio genera. Es una señal para revisar el financiamiento.",
@@ -30,7 +30,7 @@
     "pregunta": "La Tía Rosa compra un horno con un préstamo bancario a 3 años. ¿Qué secciones del Balance General aumentan?",
     "opciones": [
       "Activo no corriente y Pasivo no corriente",
-      "Activo corriente y Patrimonio de la empresa",
+      "Activo corriente y Patrimonio del dueño",
       "Solo el Estado de Resultados",
       "Pasivo corriente y Patrimonio"
     ],
@@ -45,7 +45,7 @@
       "Que la empresa no alcance a pagar sus deudas de corto plazo",
       "Que la empresa gane demasiado y pague más impuestos de lo previsto",
       "Que tenga muchos activos fijos",
-      "Nada: es lo normal en toda empresa que está creciendo"
+      "Nada: es lo normal en toda empresa que está creciendo rápido"
     ],
     "correcta": 0,
     "explicacion": "Por cada $1 que debe a corto plazo, solo tiene $0,60 en recursos de corto plazo: es un problema de liquidez.",

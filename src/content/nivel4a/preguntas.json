@@ -108,7 +108,7 @@
     "pregunta": "La empresa tiene un juicio y los abogados dicen que es posible, pero poco probable, perderlo. ¿Qué se hace?",
     "opciones": [
       "No se registra provisión; se revela como pasivo contingente en las notas",
-      "Se registra una provisión por el monto total demandado, por prudencia",
+      "Se registra una provisión por el monto total demandado, por pura prudencia",
       "Se registra un gasto y se paga de inmediato al demandante para cerrar el juicio",
       "No se hace nada ni se informa"
     ],
@@ -160,7 +160,7 @@
     "pregunta": "¿La depreciación implica una salida de dinero?",
     "opciones": [
       "No: es un gasto contable que reparte un costo ya pagado",
-      "Sí: se paga mensualmente al banco que financió la compra del activo",
+      "Sí: se paga cada mes al banco que financió el activo",
       "Sí: se paga al SII",
       "Solo si la máquina se repara"
     ],
@@ -174,7 +174,7 @@
     "opciones": [
       "En forma prospectiva: afecta el período actual y los futuros",
       "Se corrigen todos los años anteriores, como si fuera un error contable",
-      "No se puede cambiar nunca",
+      "No se puede cambiar nunca, porque la vida útil se fija al comprar el activo",
       "Se registra como ingreso"
     ],
     "correcta": 0,
@@ -187,7 +187,7 @@
     "opciones": [
       "Su costo menos la depreciación acumulada (y deterioros)",
       "Su precio de mercado actual",
-      "Lo que costaría comprarla hoy, nueva, al mismo proveedor",
+      "Lo que costaría hoy comprarla nueva, al mismo proveedor",
       "El valor que figura en la factura de compra"
     ],
     "correcta": 0,

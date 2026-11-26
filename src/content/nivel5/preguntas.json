@@ -56,7 +56,7 @@
     "pregunta": "¿Qué pasa con un gasto rechazado que beneficia al dueño, como un viaje familiar pagado por la empresa?",
     "opciones": [
       "Se agrega a la RLI y además queda afecto a la tributación especial del art. 21",
-      "Es un gasto aceptado si está respaldado con boleta o factura a nombre de la empresa",
+      "Es un gasto aceptado si se respalda con una boleta o factura de la empresa",
       "Solo se registra como ingreso del dueño",
       "No tiene ningún efecto tributario"
     ],
@@ -187,7 +187,7 @@
     "opciones": [
       "No: son gastos rechazados y se agregan a la RLI",
       "Sí, porque se pagaron con un comprobante del SII que las respalda",
-      "Sí, si son menores a $100.000",
+      "Sí, si son menores a $100.000 y se pagaron dentro del mes",
       "Solo si las paga el gerente"
     ],
     "correcta": 0,
@@ -252,7 +252,7 @@
     "opciones": [
       "Se agregan: son gastos rechazados",
       "Se deducen, como cualquier compra del giro",
-      "No se ajustan",
+      "No se ajustan, porque igual son costos",
       "Se duplican"
     ],
     "correcta": 0,
@@ -278,7 +278,7 @@
     "opciones": [
       "En su Formulario 29 del mes siguiente al pago",
       "En abril, en el Formulario 22 que presenta el profesional",
-      "Nunca: la paga el profesional",
+      "Nunca: la retención la paga el propio profesional",
       "Al final del año"
     ],
     "correcta": 0,

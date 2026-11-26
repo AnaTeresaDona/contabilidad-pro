@@ -110,7 +110,7 @@
       "IVA Débito Fiscal, un pasivo",
       "IVA Crédito Fiscal, un activo",
       "Un gasto de la empresa",
-      "Parte del costo de la mercadería"
+      "Parte del costo del producto"
     ],
     "correcta": 1,
     "explicacion": "El IVA de las compras es un crédito: la empresa lo descuenta del IVA que cobra en sus ventas. Por eso es un activo (IVA Crédito Fiscal).",
@@ -188,7 +188,7 @@
       "Aumenta un activo y disminuye un pasivo",
       "Disminuye un activo y disminuye un pasivo",
       "Disminuye un activo y aumenta un gasto",
-      "Aumenta un pasivo y disminuye el patrimonio"
+      "Aumenta un pasivo y baja el patrimonio"
     ],
     "correcta": 1,
     "explicacion": "Sale dinero (disminuye Banco o Caja) y se extingue la deuda (disminuye Proveedores). Pagar una deuda no es un gasto: el gasto se registró cuando se compró.",

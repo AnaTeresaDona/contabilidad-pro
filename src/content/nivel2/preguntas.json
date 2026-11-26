@@ -17,7 +17,7 @@
     "pregunta": "¿Qué registra el Libro Diario?",
     "opciones": [
       "Las operaciones en orden cronológico, como asientos",
-      "Los saldos finales de cada cuenta al cierre del ejercicio",
+      "Los saldos de cada cuenta al cierre del ejercicio",
       "Solo las ventas del día con su boleta o factura",
       "Los sueldos de los trabajadores"
     ],
@@ -56,7 +56,7 @@
     "pregunta": "¿Cuáles son las cuatro parejas de columnas del Balance de 8 columnas?",
     "opciones": [
       "Sumas, Saldos, Inventario y Resultados",
-      "Activo, Pasivo, Ingresos y Gastos del año",
+      "Activo, Pasivo, Ingresos y Gastos",
       "Debe, Haber, IVA Crédito e IVA Débito",
       "Caja, Banco, Clientes y Proveedores"
     ],
@@ -69,7 +69,7 @@
     "pregunta": "En el Balance de 8 columnas, ¿dónde van las cuentas de Ingreso y de Gasto?",
     "opciones": [
       "En Resultados: los gastos en Pérdidas y los ingresos en Ganancias",
-      "En Inventario: los gastos en el Activo y los ingresos en el Pasivo",
+      "En Inventario: los gastos en Activo y los ingresos en Pasivo",
       "Solo en la columna de Sumas",
       "No aparecen en el balance"
     ],
@@ -149,7 +149,7 @@
       "Para anular o rebajar una factura ya emitida",
       "Para cobrarle al cliente un monto adicional a la factura",
       "Para trasladar mercaderías",
-      "Para pedir un préstamo al banco"
+      "Para pedir un préstamo al banco con la factura como garantía"
     ],
     "correcta": 0,
     "explicacion": "La nota de crédito (61) disminuye o anula una factura: por devoluciones, descuentos posteriores o errores. La nota de débito (56) hace lo contrario: aumenta el monto.",
@@ -240,7 +240,7 @@
       "Cuando la venta o servicio está exento de IVA",
       "Cuando el cliente no quiere pagar el IVA de su compra",
       "Para anular una factura",
-      "Para trasladar mercaderías"
+      "Para trasladar mercaderías entre bodegas de la empresa"
     ],
     "correcta": 0,
     "explicacion": "Las operaciones exentas no llevan IVA, pero igual deben documentarse.",
@@ -277,7 +277,7 @@
     "pregunta": "Una cuenta de ingreso (Ventas) aparece con saldo deudor. ¿Qué indica?",
     "opciones": [
       "Probablemente un error: los ingresos suelen tener saldo acreedor",
-      "Que se vendió mucho más de lo habitual durante el mes",
+      "Que en el mes se vendió mucho más de lo habitual, sobre todo al crédito",
       "Que es algo normal a fin de mes, antes de hacer el cierre contable",
       "Que la empresa tiene que pagar más IVA ese período"
     ],
@@ -290,7 +290,7 @@
     "pregunta": "En el Libro Mayor, ¿cómo se representa cada cuenta?",
     "opciones": [
       "Como una Cuenta T con su Debe y su Haber",
-      "Como un asiento completo con fecha y glosa",
+      "Como un asiento con fecha y glosa",
       "Como una factura",
       "Como un porcentaje del total del balance"
     ],
@@ -303,7 +303,7 @@
     "pregunta": "¿Qué es el remanente de crédito fiscal?",
     "opciones": [
       "El IVA crédito que excede al débito del mes y se usa después",
-      "Una multa que cobra el SII por declarar el IVA fuera de plazo",
+      "Una multa que cobra el SII cuando se declara el IVA tarde",
       "El IVA que se paga en las boletas de compras del mes",
       "Un préstamo del banco"
     ],

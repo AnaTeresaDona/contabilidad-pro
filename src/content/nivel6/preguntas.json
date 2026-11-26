@@ -56,7 +56,7 @@
     "pregunta": "¿Qué mide el ROE?",
     "opciones": [
       "La rentabilidad del patrimonio: lo que gana la empresa por cada peso de los dueños",
-      "La rentabilidad de todos los activos de la empresa, sin importar cómo se financiaron",
+      "La rentabilidad de todos los activos de la empresa, sin ver cómo se financian",
       "El margen de cada venta",
       "La liquidez de la empresa"
     ],
@@ -121,7 +121,7 @@
     "pregunta": "¿Cuáles son las tres actividades del estado de flujos de efectivo?",
     "opciones": [
       "De operación, de inversión y de financiamiento",
-      "Corriente, no corriente y patrimonio de la empresa",
+      "De corriente, de no corriente y de patrimonio",
       "Ventas, costos y gastos",
       "Debe, haber y saldo"
     ],
@@ -147,7 +147,7 @@
     "pregunta": "En el método indirecto, un aumento de la cuenta Clientes…",
     "opciones": [
       "Se resta, porque son ventas que todavía no se cobran",
-      "Se suma, porque son más ventas",
+      "Se suma, porque son más ventas del período que aumentan la caja",
       "No afecta el flujo",
       "Se suma, porque es un activo que la empresa podrá cobrar después"
     ],
@@ -175,7 +175,7 @@
       "Cuántos pesos de venta genera cada peso invertido en activos",
       "Cuánto se deprecian los activos",
       "Cuántos activos nuevos se compraron en el año para reemplazar a los antiguos",
-      "La utilidad por cada activo"
+      "La utilidad que genera cada activo de la empresa durante el año"
     ],
     "correcta": 0,
     "explicacion": "Es una medida de eficiencia: con la misma inversión, una empresa que vende más hace trabajar mejor sus activos.",
@@ -199,7 +199,7 @@
     "pregunta": "¿Cómo debería financiarse el capital de trabajo permanente de una empresa en crecimiento?",
     "opciones": [
       "Con recursos de largo plazo (patrimonio o deuda de largo plazo)",
-      "Con deuda de muy corto plazo que se renueva cada mes con el banco",
+      "Con deuda de corto plazo que se renueva cada mes con el banco",
       "Atrasando el pago de impuestos",
       "No necesita financiamiento"
     ],
@@ -212,7 +212,7 @@
     "pregunta": "Razón corriente 1,5 y prueba ácida 0,6. ¿Qué concluyes?",
     "opciones": [
       "La liquidez depende mucho del inventario",
-      "La empresa tiene demasiada caja sin invertir",
+      "La empresa tiene demasiada caja ociosa",
       "No tiene inventario",
       "No tiene deudas"
     ],

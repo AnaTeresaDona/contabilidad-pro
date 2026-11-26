@@ -31,7 +31,7 @@
     "opciones": [
       "Probablemente no: está muy endeudada y apenas cubre sus intereses",
       "Sí, porque una deuda alta muestra que otros bancos ya confiaron en la empresa",
-      "Sí, porque cubre sus intereses más de una vez",
+      "Sí, porque cubre sus intereses más de una vez, y con eso basta para el banco",
       "No importa: los bancos solo miran las ventas"
     ],
     "correcta": 0,
@@ -43,7 +43,7 @@
     "pregunta": "Las ventas crecieron 30% y el costo de ventas creció 45%. ¿Qué le pasó al margen bruto?",
     "opciones": [
       "Bajó, porque el costo creció más que las ventas",
-      "Subió, porque las ventas crecieron un 30% en el año",
+      "Subió, porque las ventas crecieron 30% este año",
       "No cambió",
       "No se puede saber nada"
     ],
@@ -69,7 +69,7 @@
     "pregunta": "Los días de pago a proveedores bajaron de 45 a 20, y lo demás no cambió. ¿Qué pasa con el ciclo de caja?",
     "opciones": [
       "Se alarga 25 días: la empresa paga antes y necesita más capital de trabajo",
-      "Se acorta 25 días, porque la empresa queda debiendo menos a sus proveedores",
+      "Se acorta 25 días, porque la empresa le debe menos a sus proveedores",
       "No cambia",
       "Mejora la liquidez"
     ],
