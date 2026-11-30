@@ -106,6 +106,11 @@ Ramo aparte basado en los temas del curso Legislación Comercial y Tributaria (c
 - Jefe: la fiscalizadora del SII (IVA, prescripción, pagaré impago y cliente en liquidación).
 - 12 preguntas de repaso de conceptos y el logro «En regla».
 
+## Fase 15 — Hecha (Materia siempre a mano, voz y Gemini)
+- Pantalla «Materia»: apuntes de todos los niveles, abiertos desde el inicio. Botón «Apuntes» durante los ejercicios, sin perder lo avanzado.
+- Lectura en voz alta por partes (pausar, seguir, detener, o escuchar todos los temas), con la voz del equipo y la velocidad de Ajustes.
+- «Preguntar a Gemini»: comparte la pregunta en el celular, o la copia y abre Gemini en el computador. Sin claves ni costos.
+
 ## Siguientes ideas
 - Emparejar el largo de las alternativas en las preguntas de todos los niveles (hoy la correcta suele ser la más larga).
 - Hacer que funcione sin internet (aplicación web instalable).

@@ -58,13 +58,15 @@ export function hablar(texto: string, velocidad = 1, alTerminar?: () => void): v
   if (v) u.voice = v;
   u.rate = velocidad;
   const id = ++lectura;
-  const fin = () => {
-    // Si ya empezó otra lectura, esta no apaga el indicador.
-    if (id === lectura) avisar(false);
+  // Una lectura reemplazada o cancelada no apaga el indicador ni avisa que terminó.
+  u.onend = () => {
+    if (id !== lectura) return;
+    avisar(false);
     alTerminar?.();
   };
-  u.onend = fin;
-  u.onerror = fin;
+  u.onerror = () => {
+    if (id === lectura) avisar(false);
+  };
   avisar(true);
   s.speak(u);
 }

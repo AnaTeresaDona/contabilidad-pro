@@ -53,6 +53,7 @@ export function Mapa({ ir }: { ir: (r: Ruta) => void }) {
       )}
 
       <section className="grid grid-cols-2 gap-3">
+        <Acceso emoji="📖" titulo="Materia" detalle="Apuntes de todos los niveles, para leer o escuchar" resaltar onClick={() => ir({ pantalla: 'materia' })} />
         <Acceso emoji="🏪" titulo="Mi empresa" detalle="Libro diario y mayor" onClick={() => ir({ pantalla: 'empresa' })} />
         <Acceso
           emoji="📚"

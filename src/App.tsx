@@ -11,6 +11,7 @@ import { Ajustes } from './pantallas/Ajustes';
 import { Premios } from './pantallas/Premios';
 import { Estadisticas } from './pantallas/Estadisticas';
 import { RepasoConceptos } from './pantallas/RepasoConceptos';
+import { Materia } from './pantallas/Materia';
 import { seguirCampos } from './lib/campos';
 
 seguirCampos();
@@ -24,7 +25,8 @@ export type Ruta =
   | { pantalla: 'ajustes' }
   | { pantalla: 'premios' }
   | { pantalla: 'estadisticas' }
-  | { pantalla: 'conceptos' };
+  | { pantalla: 'conceptos' }
+  | { pantalla: 'materia' };
 
 const TITULOS: Record<Exclude<Ruta['pantalla'], 'nivel' | 'mapa'>, string> = {
   empresa: 'Mi empresa',
@@ -34,6 +36,7 @@ const TITULOS: Record<Exclude<Ruta['pantalla'], 'nivel' | 'mapa'>, string> = {
   premios: 'Camino al cielo',
   estadisticas: 'Mis estadísticas',
   conceptos: 'Repaso de conceptos',
+  materia: 'Materia',
 };
 
 export default function App() {
@@ -51,7 +54,7 @@ export default function App() {
     <div className="min-h-dvh">
       <Encabezado titulo={titulo} onVolver={ruta.pantalla === 'mapa' ? undefined : volver} onPremios={() => setRuta({ pantalla: 'premios' })} />
       <AvisosLogros />
-      <main className="mx-auto max-w-3xl px-4 py-5">
+      <main className="mx-auto max-w-3xl px-4 pt-5 pb-24">
         {ruta.pantalla === 'mapa' && <Mapa ir={setRuta} />}
         {ruta.pantalla === 'nivel' && (
           <PantallaNivel
@@ -69,6 +72,7 @@ export default function App() {
         {ruta.pantalla === 'premios' && <Premios />}
         {ruta.pantalla === 'estadisticas' && <Estadisticas />}
         {ruta.pantalla === 'conceptos' && <RepasoConceptos />}
+        {ruta.pantalla === 'materia' && <Materia />}
       </main>
     </div>
   );

@@ -137,6 +137,7 @@ function Partida({
   onVerPremios: () => void;
   pausada: boolean;
 }) {
+  const [verApuntesAhora, setVerApuntes] = useState(false);
   const contenido = CONTENIDO[id];
   const info = infoNivel(id);
   const color = COLORES[info.color];
@@ -471,6 +472,27 @@ function Partida({
           onVolver={() => setFase('hub')}
           onComenzar={() => empezarPaso(pasoCompletado(progreso, id, 'conceptos') ? (PASOS_NIVEL.find((p) => !pasoCompletado(progreso, id, p)) ?? 'conceptos') : 'conceptos')}
         />
+      )}
+
+      {(fase === 'jugando' || fase === 'refuerzo' || fase === 'jefe') && (
+        <button
+          onClick={() => setVerApuntes(true)}
+          className="fixed bottom-4 right-4 z-30 rounded-full border-2 border-slate-800 bg-amber-300 px-4 py-3 text-sm font-extrabold text-slate-900 shadow-lg"
+          aria-label="Ver los apuntes del nivel sin salir del ejercicio"
+        >
+          📖 Apuntes
+        </button>
+      )}
+      {verApuntesAhora && (
+        <Modal onCerrar={() => setVerApuntes(false)}>
+          <div className="mb-3 flex items-center justify-between">
+            <p className="text-sm font-extrabold text-slate-500">Tu ejercicio sigue donde lo dejaste.</p>
+            <button onClick={() => setVerApuntes(false)} className="rounded-full bg-slate-100 px-3 py-1.5 text-sm font-extrabold">
+              Cerrar ✕
+            </button>
+          </div>
+          <Apuntes titulo={info.titulo} apuntes={contenido.apuntes} enVentana />
+        </Modal>
       )}
 
       {retomada && (fase === 'jugando' || fase === 'refuerzo' || fase === 'jefe') && (
